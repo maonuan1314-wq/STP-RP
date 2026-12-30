@@ -1,0 +1,29 @@
+dataset: Fashion-MNIST
+D: 784
+d: 392
+b: 28
+classes: 10
+train: 54000
+validation: 6000
+test: 10000
+split_count: 1
+C: 0.1
+dimensions:
+- 588
+- 504
+- 392
+- 280
+- 196
+blocks:
+- 14
+- 28
+- 56
+trp:
+- 28
+- 28
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4

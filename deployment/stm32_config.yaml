@@ -1,0 +1,20 @@
+dataset: Fashion-MNIST
+D: 784
+d: 392
+b_stp: 28
+seed: 0
+tool: ST Edge AI Core
+version: "4.1.0-20732 33a7f37f5"
+precision: FP32
+opset: 13
+ir_version: 8
+batch: 1
+optimization: balanced
+split_weights: true
+boards:
+  STM32H7S78-DK:
+    cpu_MHz: 600
+    scopes: [Projection, SVM, MLP]
+  NUCLEO-H743ZI2:
+    cpu_MHz: 480
+    scopes: [Projection, SVM]

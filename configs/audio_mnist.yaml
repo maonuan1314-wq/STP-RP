@@ -1,0 +1,29 @@
+dataset: AudioMNIST
+D: 3200
+d: 1600
+b: 32
+classes: 10
+train: 18000
+validation: 6000
+test: 6000
+split_count: 5
+C: 0.001
+dimensions:
+- 2400
+- 2016
+- 1600
+- 1120
+- 800
+blocks:
+- 16
+- 32
+- 64
+trp:
+- 50
+- 64
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4

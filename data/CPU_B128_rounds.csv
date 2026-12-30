@@ -1,0 +1,1471 @@
+head,method,seed,batch,inputs,forwards,warmup,scope,repeat,elapsed_ns
+MLP,Gaussian TRP,0,128,1024,8,10,classifier,1,1836300
+MLP,Gaussian TRP,0,128,1024,8,10,end_to_end,1,16674300
+MLP,Gaussian TRP,0,128,1024,8,10,projection,1,14967600
+MLP,STP-Trainable,0,128,1024,8,10,classifier,1,1902700
+MLP,STP-Trainable,0,128,1024,8,10,end_to_end,1,3716600
+MLP,STP-Trainable,0,128,1024,8,10,projection,1,1689500
+SVM,SRHT,0,128,1024,8,10,projection,1,20617200
+SVM,SRHT,0,128,1024,8,10,classifier,1,643200
+SVM,SRHT,0,128,1024,8,10,end_to_end,1,21651700
+MLP,SRP,0,128,1024,8,10,projection,1,2278600
+MLP,SRP,0,128,1024,8,10,classifier,1,1875500
+MLP,SRP,0,128,1024,8,10,end_to_end,1,4256400
+MLP,STP-Gaussian,0,128,1024,8,10,projection,1,1659300
+MLP,STP-Gaussian,0,128,1024,8,10,classifier,1,1907200
+MLP,STP-Gaussian,0,128,1024,8,10,end_to_end,1,3598000
+SVM,Gaussian RP,0,128,1024,8,10,end_to_end,1,7654400
+SVM,Gaussian RP,0,128,1024,8,10,projection,1,6852500
+SVM,Gaussian RP,0,128,1024,8,10,classifier,1,889800
+SVM,Gaussian TRP,0,128,1024,8,10,end_to_end,1,16842900
+SVM,Gaussian TRP,0,128,1024,8,10,projection,1,13282800
+SVM,Gaussian TRP,0,128,1024,8,10,classifier,1,689100
+MLP,SRHT,0,128,1024,8,10,end_to_end,1,22970600
+MLP,SRHT,0,128,1024,8,10,projection,1,20872700
+MLP,SRHT,0,128,1024,8,10,classifier,1,1826800
+SVM,SRP,0,128,1024,8,10,classifier,1,587300
+SVM,SRP,0,128,1024,8,10,end_to_end,1,3182900
+SVM,SRP,0,128,1024,8,10,projection,1,3793700
+MLP,Dense-T,0,128,1024,8,10,classifier,1,1904000
+MLP,Dense-T,0,128,1024,8,10,end_to_end,1,8619000
+MLP,Dense-T,0,128,1024,8,10,projection,1,6604400
+MLP,Gaussian RP,0,128,1024,8,10,classifier,1,1844700
+MLP,Gaussian RP,0,128,1024,8,10,end_to_end,1,8584100
+MLP,Gaussian RP,0,128,1024,8,10,projection,1,6631600
+SVM,STP-Gaussian,0,128,1024,8,10,projection,1,1769000
+SVM,STP-Gaussian,0,128,1024,8,10,classifier,1,713300
+SVM,STP-Gaussian,0,128,1024,8,10,end_to_end,1,2611200
+MLP,STP-Trainable,1,128,1024,8,10,classifier,1,1958000
+MLP,STP-Trainable,1,128,1024,8,10,end_to_end,1,3919400
+MLP,STP-Trainable,1,128,1024,8,10,projection,1,1710700
+SVM,SRHT,1,128,1024,8,10,projection,1,28481600
+SVM,SRHT,1,128,1024,8,10,classifier,1,598300
+SVM,SRHT,1,128,1024,8,10,end_to_end,1,22094900
+MLP,SRP,1,128,1024,8,10,projection,1,2314000
+MLP,SRP,1,128,1024,8,10,classifier,1,1898000
+MLP,SRP,1,128,1024,8,10,end_to_end,1,4370000
+MLP,STP-Gaussian,1,128,1024,8,10,projection,1,1638900
+MLP,STP-Gaussian,1,128,1024,8,10,classifier,1,1930900
+MLP,STP-Gaussian,1,128,1024,8,10,end_to_end,1,3720700
+SVM,Gaussian RP,1,128,1024,8,10,end_to_end,1,8451500
+SVM,Gaussian RP,1,128,1024,8,10,projection,1,6858000
+SVM,Gaussian RP,1,128,1024,8,10,classifier,1,681200
+SVM,Gaussian TRP,1,128,1024,8,10,end_to_end,1,21839400
+SVM,Gaussian TRP,1,128,1024,8,10,projection,1,21549100
+SVM,Gaussian TRP,1,128,1024,8,10,classifier,1,618200
+MLP,SRHT,1,128,1024,8,10,end_to_end,1,24061300
+MLP,SRHT,1,128,1024,8,10,projection,1,21436100
+MLP,SRHT,1,128,1024,8,10,classifier,1,1847900
+SVM,SRP,1,128,1024,8,10,classifier,1,606400
+SVM,SRP,1,128,1024,8,10,end_to_end,1,3056500
+SVM,SRP,1,128,1024,8,10,projection,1,2316100
+MLP,Dense-T,1,128,1024,8,10,classifier,1,1894100
+MLP,Dense-T,1,128,1024,8,10,end_to_end,1,8895800
+MLP,Dense-T,1,128,1024,8,10,projection,1,6745900
+MLP,Gaussian RP,1,128,1024,8,10,classifier,1,1862300
+MLP,Gaussian RP,1,128,1024,8,10,end_to_end,1,9011300
+MLP,Gaussian RP,1,128,1024,8,10,projection,1,6813800
+SVM,STP-Gaussian,1,128,1024,8,10,projection,1,1644400
+SVM,STP-Gaussian,1,128,1024,8,10,classifier,1,591600
+SVM,STP-Gaussian,1,128,1024,8,10,end_to_end,1,2248700
+MLP,Gaussian TRP,1,128,1024,8,10,projection,1,16846600
+MLP,Gaussian TRP,1,128,1024,8,10,classifier,1,1910600
+MLP,Gaussian TRP,1,128,1024,8,10,end_to_end,1,18713600
+MLP,SRP,2,128,1024,8,10,projection,1,2314900
+MLP,SRP,2,128,1024,8,10,classifier,1,1893500
+MLP,SRP,2,128,1024,8,10,end_to_end,1,4407800
+MLP,STP-Gaussian,2,128,1024,8,10,projection,1,1622700
+MLP,STP-Gaussian,2,128,1024,8,10,classifier,1,1873800
+MLP,STP-Gaussian,2,128,1024,8,10,end_to_end,1,3694100
+SVM,Gaussian RP,2,128,1024,8,10,end_to_end,1,7576400
+SVM,Gaussian RP,2,128,1024,8,10,projection,1,6808700
+SVM,Gaussian RP,2,128,1024,8,10,classifier,1,593800
+SVM,Gaussian TRP,2,128,1024,8,10,end_to_end,1,15959000
+SVM,Gaussian TRP,2,128,1024,8,10,projection,1,16312200
+SVM,Gaussian TRP,2,128,1024,8,10,classifier,1,687100
+MLP,SRHT,2,128,1024,8,10,end_to_end,1,23245600
+MLP,SRHT,2,128,1024,8,10,projection,1,22335100
+MLP,SRHT,2,128,1024,8,10,classifier,1,1865200
+SVM,SRP,2,128,1024,8,10,classifier,1,587400
+SVM,SRP,2,128,1024,8,10,end_to_end,1,2997200
+SVM,SRP,2,128,1024,8,10,projection,1,2222600
+MLP,Dense-T,2,128,1024,8,10,classifier,1,1814100
+MLP,Dense-T,2,128,1024,8,10,end_to_end,1,8638300
+MLP,Dense-T,2,128,1024,8,10,projection,1,6637000
+MLP,Gaussian RP,2,128,1024,8,10,classifier,1,1838900
+MLP,Gaussian RP,2,128,1024,8,10,end_to_end,1,8536600
+MLP,Gaussian RP,2,128,1024,8,10,projection,1,6941000
+SVM,STP-Gaussian,2,128,1024,8,10,projection,1,1759400
+SVM,STP-Gaussian,2,128,1024,8,10,classifier,1,637800
+SVM,STP-Gaussian,2,128,1024,8,10,end_to_end,1,2405100
+MLP,Gaussian TRP,2,128,1024,8,10,projection,1,14974200
+MLP,Gaussian TRP,2,128,1024,8,10,classifier,1,1901300
+MLP,Gaussian TRP,2,128,1024,8,10,end_to_end,1,19615500
+MLP,STP-Trainable,2,128,1024,8,10,projection,1,1654200
+MLP,STP-Trainable,2,128,1024,8,10,classifier,1,1914700
+MLP,STP-Trainable,2,128,1024,8,10,end_to_end,1,3651300
+SVM,SRHT,2,128,1024,8,10,end_to_end,1,28648500
+SVM,SRHT,2,128,1024,8,10,projection,1,20740400
+SVM,SRHT,2,128,1024,8,10,classifier,1,599900
+MLP,STP-Gaussian,3,128,1024,8,10,projection,1,1616000
+MLP,STP-Gaussian,3,128,1024,8,10,classifier,1,1852100
+MLP,STP-Gaussian,3,128,1024,8,10,end_to_end,1,3624700
+SVM,Gaussian RP,3,128,1024,8,10,end_to_end,1,7733000
+SVM,Gaussian RP,3,128,1024,8,10,projection,1,6962000
+SVM,Gaussian RP,3,128,1024,8,10,classifier,1,633200
+SVM,Gaussian TRP,3,128,1024,8,10,end_to_end,1,24407500
+SVM,Gaussian TRP,3,128,1024,8,10,projection,1,20477100
+SVM,Gaussian TRP,3,128,1024,8,10,classifier,1,747800
+MLP,SRHT,3,128,1024,8,10,end_to_end,1,25018700
+MLP,SRHT,3,128,1024,8,10,projection,1,22051800
+MLP,SRHT,3,128,1024,8,10,classifier,1,1902800
+SVM,SRP,3,128,1024,8,10,classifier,1,648200
+SVM,SRP,3,128,1024,8,10,end_to_end,1,3543400
+SVM,SRP,3,128,1024,8,10,projection,1,5003600
+MLP,Dense-T,3,128,1024,8,10,classifier,1,3025100
+MLP,Dense-T,3,128,1024,8,10,end_to_end,1,10589300
+MLP,Dense-T,3,128,1024,8,10,projection,1,7139000
+MLP,Gaussian RP,3,128,1024,8,10,classifier,1,1858700
+MLP,Gaussian RP,3,128,1024,8,10,end_to_end,1,8853900
+MLP,Gaussian RP,3,128,1024,8,10,projection,1,6667700
+SVM,STP-Gaussian,3,128,1024,8,10,projection,1,1682100
+SVM,STP-Gaussian,3,128,1024,8,10,classifier,1,681500
+SVM,STP-Gaussian,3,128,1024,8,10,end_to_end,1,2249900
+MLP,Gaussian TRP,3,128,1024,8,10,projection,1,14132200
+MLP,Gaussian TRP,3,128,1024,8,10,classifier,1,1934900
+MLP,Gaussian TRP,3,128,1024,8,10,end_to_end,1,21165900
+MLP,STP-Trainable,3,128,1024,8,10,projection,1,2069900
+MLP,STP-Trainable,3,128,1024,8,10,classifier,1,2891400
+MLP,STP-Trainable,3,128,1024,8,10,end_to_end,1,4374300
+SVM,SRHT,3,128,1024,8,10,end_to_end,1,21604400
+SVM,SRHT,3,128,1024,8,10,projection,1,21138000
+SVM,SRHT,3,128,1024,8,10,classifier,1,607700
+MLP,SRP,3,128,1024,8,10,end_to_end,1,4549100
+MLP,SRP,3,128,1024,8,10,projection,1,2524500
+MLP,SRP,3,128,1024,8,10,classifier,1,2026900
+SVM,Gaussian TRP,4,128,1024,8,10,end_to_end,1,27042000
+SVM,Gaussian TRP,4,128,1024,8,10,projection,1,26546700
+SVM,Gaussian TRP,4,128,1024,8,10,classifier,1,642400
+MLP,SRHT,4,128,1024,8,10,end_to_end,1,24409000
+MLP,SRHT,4,128,1024,8,10,projection,1,28756000
+MLP,SRHT,4,128,1024,8,10,classifier,1,1880600
+SVM,SRP,4,128,1024,8,10,classifier,1,598700
+SVM,SRP,4,128,1024,8,10,end_to_end,1,3192900
+SVM,SRP,4,128,1024,8,10,projection,1,2369800
+MLP,Dense-T,4,128,1024,8,10,classifier,1,1928100
+MLP,Dense-T,4,128,1024,8,10,end_to_end,1,8778300
+MLP,Dense-T,4,128,1024,8,10,projection,1,6758900
+MLP,Gaussian RP,4,128,1024,8,10,classifier,1,2427400
+MLP,Gaussian RP,4,128,1024,8,10,end_to_end,1,9288700
+MLP,Gaussian RP,4,128,1024,8,10,projection,1,6913000
+SVM,STP-Gaussian,4,128,1024,8,10,projection,1,1681400
+SVM,STP-Gaussian,4,128,1024,8,10,classifier,1,681400
+SVM,STP-Gaussian,4,128,1024,8,10,end_to_end,1,2391700
+MLP,Gaussian TRP,4,128,1024,8,10,projection,1,26645700
+MLP,Gaussian TRP,4,128,1024,8,10,classifier,1,1885500
+MLP,Gaussian TRP,4,128,1024,8,10,end_to_end,1,28423600
+MLP,STP-Trainable,4,128,1024,8,10,projection,1,2275700
+MLP,STP-Trainable,4,128,1024,8,10,classifier,1,2045100
+MLP,STP-Trainable,4,128,1024,8,10,end_to_end,1,3833600
+SVM,SRHT,4,128,1024,8,10,end_to_end,1,21985800
+SVM,SRHT,4,128,1024,8,10,projection,1,37264100
+SVM,SRHT,4,128,1024,8,10,classifier,1,598100
+MLP,SRP,4,128,1024,8,10,end_to_end,1,4962500
+MLP,SRP,4,128,1024,8,10,projection,1,3256600
+MLP,SRP,4,128,1024,8,10,classifier,1,1886700
+MLP,STP-Gaussian,4,128,1024,8,10,end_to_end,1,3551200
+MLP,STP-Gaussian,4,128,1024,8,10,projection,1,1559000
+MLP,STP-Gaussian,4,128,1024,8,10,classifier,1,1876400
+SVM,Gaussian RP,4,128,1024,8,10,classifier,1,593400
+SVM,Gaussian RP,4,128,1024,8,10,end_to_end,1,7212200
+SVM,Gaussian RP,4,128,1024,8,10,projection,1,6618600
+MLP,STP-Gaussian,2,128,1024,8,0,classifier,2,2111600
+MLP,STP-Gaussian,2,128,1024,8,0,end_to_end,2,3800700
+MLP,STP-Gaussian,2,128,1024,8,0,projection,2,1680700
+SVM,Gaussian RP,2,128,1024,8,0,projection,2,6891800
+SVM,Gaussian RP,2,128,1024,8,0,classifier,2,720300
+SVM,Gaussian RP,2,128,1024,8,0,end_to_end,2,7295300
+SVM,Gaussian TRP,2,128,1024,8,0,projection,2,18654700
+SVM,Gaussian TRP,2,128,1024,8,0,classifier,2,1381700
+SVM,Gaussian TRP,2,128,1024,8,0,end_to_end,2,16873900
+MLP,SRHT,2,128,1024,8,0,projection,2,28779300
+MLP,SRHT,2,128,1024,8,0,classifier,2,2533700
+MLP,SRHT,2,128,1024,8,0,end_to_end,2,23694400
+SVM,SRP,2,128,1024,8,0,end_to_end,2,3909300
+SVM,SRP,2,128,1024,8,0,projection,2,2518300
+SVM,SRP,2,128,1024,8,0,classifier,2,1240600
+MLP,Dense-T,2,128,1024,8,0,end_to_end,2,10288000
+MLP,Dense-T,2,128,1024,8,0,projection,2,7519900
+MLP,Dense-T,2,128,1024,8,0,classifier,2,2686700
+MLP,Gaussian RP,2,128,1024,8,0,end_to_end,2,9141300
+MLP,Gaussian RP,2,128,1024,8,0,projection,2,6689400
+MLP,Gaussian RP,2,128,1024,8,0,classifier,2,2425300
+SVM,STP-Gaussian,2,128,1024,8,0,classifier,2,1181200
+SVM,STP-Gaussian,2,128,1024,8,0,end_to_end,2,2417500
+SVM,STP-Gaussian,2,128,1024,8,0,projection,2,1750100
+MLP,Gaussian TRP,2,128,1024,8,0,classifier,2,2514900
+MLP,Gaussian TRP,2,128,1024,8,0,end_to_end,2,22354500
+MLP,Gaussian TRP,2,128,1024,8,0,projection,2,14401200
+MLP,STP-Trainable,2,128,1024,8,0,classifier,2,2454100
+MLP,STP-Trainable,2,128,1024,8,0,end_to_end,2,3832000
+MLP,STP-Trainable,2,128,1024,8,0,projection,2,1668200
+SVM,SRHT,2,128,1024,8,0,projection,2,20864100
+SVM,SRHT,2,128,1024,8,0,classifier,2,1175600
+SVM,SRHT,2,128,1024,8,0,end_to_end,2,21528100
+MLP,SRP,2,128,1024,8,0,projection,2,2507900
+MLP,SRP,2,128,1024,8,0,classifier,2,2773000
+MLP,SRP,2,128,1024,8,0,end_to_end,2,6245300
+SVM,Gaussian TRP,3,128,1024,8,0,projection,2,19296600
+SVM,Gaussian TRP,3,128,1024,8,0,classifier,2,1272900
+SVM,Gaussian TRP,3,128,1024,8,0,end_to_end,2,17215100
+MLP,SRHT,3,128,1024,8,0,projection,2,21226100
+MLP,SRHT,3,128,1024,8,0,classifier,2,2514300
+MLP,SRHT,3,128,1024,8,0,end_to_end,2,27210700
+SVM,SRP,3,128,1024,8,0,end_to_end,2,3463100
+SVM,SRP,3,128,1024,8,0,projection,2,2425300
+SVM,SRP,3,128,1024,8,0,classifier,2,1281200
+MLP,Dense-T,3,128,1024,8,0,end_to_end,2,9413600
+MLP,Dense-T,3,128,1024,8,0,projection,2,6789900
+MLP,Dense-T,3,128,1024,8,0,classifier,2,2456400
+MLP,Gaussian RP,3,128,1024,8,0,end_to_end,2,9213800
+MLP,Gaussian RP,3,128,1024,8,0,projection,2,6760300
+MLP,Gaussian RP,3,128,1024,8,0,classifier,2,2518000
+SVM,STP-Gaussian,3,128,1024,8,0,classifier,2,1228700
+SVM,STP-Gaussian,3,128,1024,8,0,end_to_end,2,2406700
+SVM,STP-Gaussian,3,128,1024,8,0,projection,2,1687200
+MLP,Gaussian TRP,3,128,1024,8,0,classifier,2,2568100
+MLP,Gaussian TRP,3,128,1024,8,0,end_to_end,2,21442800
+MLP,Gaussian TRP,3,128,1024,8,0,projection,2,15464100
+MLP,STP-Trainable,3,128,1024,8,0,classifier,2,2508100
+MLP,STP-Trainable,3,128,1024,8,0,end_to_end,2,3850800
+MLP,STP-Trainable,3,128,1024,8,0,projection,2,1657500
+SVM,SRHT,3,128,1024,8,0,projection,2,22424600
+SVM,SRHT,3,128,1024,8,0,classifier,2,1202300
+SVM,SRHT,3,128,1024,8,0,end_to_end,2,21558000
+MLP,SRP,3,128,1024,8,0,projection,2,2460100
+MLP,SRP,3,128,1024,8,0,classifier,2,2533300
+MLP,SRP,3,128,1024,8,0,end_to_end,2,4381000
+MLP,STP-Gaussian,3,128,1024,8,0,projection,2,2127100
+MLP,STP-Gaussian,3,128,1024,8,0,classifier,2,2552700
+MLP,STP-Gaussian,3,128,1024,8,0,end_to_end,2,3825300
+SVM,Gaussian RP,3,128,1024,8,0,end_to_end,2,7336200
+SVM,Gaussian RP,3,128,1024,8,0,projection,2,6641100
+SVM,Gaussian RP,3,128,1024,8,0,classifier,2,1155700
+MLP,SRHT,4,128,1024,8,0,projection,2,20875200
+MLP,SRHT,4,128,1024,8,0,classifier,2,2494600
+MLP,SRHT,4,128,1024,8,0,end_to_end,2,22825900
+SVM,SRP,4,128,1024,8,0,end_to_end,2,3355500
+SVM,SRP,4,128,1024,8,0,projection,2,2438300
+SVM,SRP,4,128,1024,8,0,classifier,2,1219500
+MLP,Dense-T,4,128,1024,8,0,end_to_end,2,9302800
+MLP,Dense-T,4,128,1024,8,0,projection,2,6733800
+MLP,Dense-T,4,128,1024,8,0,classifier,2,2026300
+MLP,Gaussian RP,4,128,1024,8,0,end_to_end,2,9640300
+MLP,Gaussian RP,4,128,1024,8,0,projection,2,6766200
+MLP,Gaussian RP,4,128,1024,8,0,classifier,2,2426800
+SVM,STP-Gaussian,4,128,1024,8,0,classifier,2,1176700
+SVM,STP-Gaussian,4,128,1024,8,0,end_to_end,2,2462200
+SVM,STP-Gaussian,4,128,1024,8,0,projection,2,1720000
+MLP,Gaussian TRP,4,128,1024,8,0,classifier,2,2434000
+MLP,Gaussian TRP,4,128,1024,8,0,end_to_end,2,20991800
+MLP,Gaussian TRP,4,128,1024,8,0,projection,2,14814900
+MLP,STP-Trainable,4,128,1024,8,0,classifier,2,2516200
+MLP,STP-Trainable,4,128,1024,8,0,end_to_end,2,4728900
+MLP,STP-Trainable,4,128,1024,8,0,projection,2,2311200
+SVM,SRHT,4,128,1024,8,0,projection,2,26863000
+SVM,SRHT,4,128,1024,8,0,classifier,2,1220900
+SVM,SRHT,4,128,1024,8,0,end_to_end,2,22097800
+MLP,SRP,4,128,1024,8,0,projection,2,2583000
+MLP,SRP,4,128,1024,8,0,classifier,2,2502200
+MLP,SRP,4,128,1024,8,0,end_to_end,2,4594500
+MLP,STP-Gaussian,4,128,1024,8,0,projection,2,1910200
+MLP,STP-Gaussian,4,128,1024,8,0,classifier,2,2348500
+MLP,STP-Gaussian,4,128,1024,8,0,end_to_end,2,3799400
+SVM,Gaussian RP,4,128,1024,8,0,end_to_end,2,7496300
+SVM,Gaussian RP,4,128,1024,8,0,projection,2,6633400
+SVM,Gaussian RP,4,128,1024,8,0,classifier,2,2608700
+SVM,Gaussian TRP,4,128,1024,8,0,end_to_end,2,24193400
+SVM,Gaussian TRP,4,128,1024,8,0,projection,2,19985200
+SVM,Gaussian TRP,4,128,1024,8,0,classifier,2,1438900
+SVM,SRP,0,128,1024,8,0,end_to_end,2,5117500
+SVM,SRP,0,128,1024,8,0,projection,2,3155100
+SVM,SRP,0,128,1024,8,0,classifier,2,1366300
+MLP,Dense-T,0,128,1024,8,0,end_to_end,2,10450100
+MLP,Dense-T,0,128,1024,8,0,projection,2,6991100
+MLP,Dense-T,0,128,1024,8,0,classifier,2,3010500
+MLP,Gaussian RP,0,128,1024,8,0,end_to_end,2,9686500
+MLP,Gaussian RP,0,128,1024,8,0,projection,2,7051000
+MLP,Gaussian RP,0,128,1024,8,0,classifier,2,2600500
+SVM,STP-Gaussian,0,128,1024,8,0,classifier,2,1141900
+SVM,STP-Gaussian,0,128,1024,8,0,end_to_end,2,2452200
+SVM,STP-Gaussian,0,128,1024,8,0,projection,2,1662500
+MLP,Gaussian TRP,0,128,1024,8,0,classifier,2,2555800
+MLP,Gaussian TRP,0,128,1024,8,0,end_to_end,2,23977900
+MLP,Gaussian TRP,0,128,1024,8,0,projection,2,15839900
+MLP,STP-Trainable,0,128,1024,8,0,classifier,2,2523700
+MLP,STP-Trainable,0,128,1024,8,0,end_to_end,2,3731600
+MLP,STP-Trainable,0,128,1024,8,0,projection,2,2121400
+SVM,SRHT,0,128,1024,8,0,projection,2,21039800
+SVM,SRHT,0,128,1024,8,0,classifier,2,1287600
+SVM,SRHT,0,128,1024,8,0,end_to_end,2,28956000
+MLP,SRP,0,128,1024,8,0,projection,2,2564000
+MLP,SRP,0,128,1024,8,0,classifier,2,2583000
+MLP,SRP,0,128,1024,8,0,end_to_end,2,4417000
+MLP,STP-Gaussian,0,128,1024,8,0,projection,2,2103700
+MLP,STP-Gaussian,0,128,1024,8,0,classifier,2,2635500
+MLP,STP-Gaussian,0,128,1024,8,0,end_to_end,2,3932800
+SVM,Gaussian RP,0,128,1024,8,0,end_to_end,2,7503600
+SVM,Gaussian RP,0,128,1024,8,0,projection,2,6740100
+SVM,Gaussian RP,0,128,1024,8,0,classifier,2,1202400
+SVM,Gaussian TRP,0,128,1024,8,0,end_to_end,2,20270000
+SVM,Gaussian TRP,0,128,1024,8,0,projection,2,14719600
+SVM,Gaussian TRP,0,128,1024,8,0,classifier,2,1283700
+MLP,SRHT,0,128,1024,8,0,end_to_end,2,23282400
+MLP,SRHT,0,128,1024,8,0,projection,2,27958200
+MLP,SRHT,0,128,1024,8,0,classifier,2,2465500
+MLP,Gaussian RP,1,128,1024,8,0,end_to_end,2,9687600
+MLP,Gaussian RP,1,128,1024,8,0,projection,2,7032500
+MLP,Gaussian RP,1,128,1024,8,0,classifier,2,2936200
+SVM,STP-Gaussian,1,128,1024,8,0,classifier,2,1183000
+SVM,STP-Gaussian,1,128,1024,8,0,end_to_end,2,2413200
+SVM,STP-Gaussian,1,128,1024,8,0,projection,2,1673300
+MLP,Gaussian TRP,1,128,1024,8,0,classifier,2,2539300
+MLP,Gaussian TRP,1,128,1024,8,0,end_to_end,2,21280600
+MLP,Gaussian TRP,1,128,1024,8,0,projection,2,15557400
+MLP,STP-Trainable,1,128,1024,8,0,classifier,2,2487100
+MLP,STP-Trainable,1,128,1024,8,0,end_to_end,2,3817600
+MLP,STP-Trainable,1,128,1024,8,0,projection,2,1699100
+SVM,SRHT,1,128,1024,8,0,projection,2,24227700
+SVM,SRHT,1,128,1024,8,0,classifier,2,1306500
+SVM,SRHT,1,128,1024,8,0,end_to_end,2,23387200
+MLP,SRP,1,128,1024,8,0,projection,2,2607000
+MLP,SRP,1,128,1024,8,0,classifier,2,2536200
+MLP,SRP,1,128,1024,8,0,end_to_end,2,4485800
+MLP,STP-Gaussian,1,128,1024,8,0,projection,2,1884200
+MLP,STP-Gaussian,1,128,1024,8,0,classifier,2,2553800
+MLP,STP-Gaussian,1,128,1024,8,0,end_to_end,2,3772600
+SVM,Gaussian RP,1,128,1024,8,0,end_to_end,2,7525500
+SVM,Gaussian RP,1,128,1024,8,0,projection,2,6713300
+SVM,Gaussian RP,1,128,1024,8,0,classifier,2,1178500
+SVM,Gaussian TRP,1,128,1024,8,0,end_to_end,2,21060000
+SVM,Gaussian TRP,1,128,1024,8,0,projection,2,18302900
+SVM,Gaussian TRP,1,128,1024,8,0,classifier,2,1276300
+MLP,SRHT,1,128,1024,8,0,end_to_end,2,23538800
+MLP,SRHT,1,128,1024,8,0,projection,2,20884500
+MLP,SRHT,1,128,1024,8,0,classifier,2,2418200
+SVM,SRP,1,128,1024,8,0,classifier,2,1211800
+SVM,SRP,1,128,1024,8,0,end_to_end,2,3215600
+SVM,SRP,1,128,1024,8,0,projection,2,2479200
+MLP,Dense-T,1,128,1024,8,0,classifier,2,2520600
+MLP,Dense-T,1,128,1024,8,0,end_to_end,2,9094800
+MLP,Dense-T,1,128,1024,8,0,projection,2,6697100
+SVM,SRP,4,128,1024,8,0,projection,3,2660500
+SVM,SRP,4,128,1024,8,0,classifier,3,751300
+SVM,SRP,4,128,1024,8,0,end_to_end,3,3147100
+MLP,Dense-T,4,128,1024,8,0,projection,3,6928500
+MLP,Dense-T,4,128,1024,8,0,classifier,3,2116800
+MLP,Dense-T,4,128,1024,8,0,end_to_end,3,8745100
+MLP,Gaussian RP,4,128,1024,8,0,projection,3,6989100
+MLP,Gaussian RP,4,128,1024,8,0,classifier,3,2014100
+MLP,Gaussian RP,4,128,1024,8,0,end_to_end,3,8971300
+SVM,STP-Gaussian,4,128,1024,8,0,end_to_end,3,2658500
+SVM,STP-Gaussian,4,128,1024,8,0,projection,3,1819700
+SVM,STP-Gaussian,4,128,1024,8,0,classifier,3,692800
+MLP,Gaussian TRP,4,128,1024,8,0,end_to_end,3,32952800
+MLP,Gaussian TRP,4,128,1024,8,0,projection,3,23694200
+MLP,Gaussian TRP,4,128,1024,8,0,classifier,3,2160400
+MLP,STP-Trainable,4,128,1024,8,0,end_to_end,3,4609100
+MLP,STP-Trainable,4,128,1024,8,0,projection,3,2225200
+MLP,STP-Trainable,4,128,1024,8,0,classifier,3,2404500
+SVM,SRHT,4,128,1024,8,0,classifier,3,701400
+SVM,SRHT,4,128,1024,8,0,end_to_end,3,21409900
+SVM,SRHT,4,128,1024,8,0,projection,3,23574300
+MLP,SRP,4,128,1024,8,0,classifier,3,2002400
+MLP,SRP,4,128,1024,8,0,end_to_end,3,4506100
+MLP,SRP,4,128,1024,8,0,projection,3,2408000
+MLP,STP-Gaussian,4,128,1024,8,0,classifier,3,1982500
+MLP,STP-Gaussian,4,128,1024,8,0,end_to_end,3,3774500
+MLP,STP-Gaussian,4,128,1024,8,0,projection,3,1828300
+SVM,Gaussian RP,4,128,1024,8,0,projection,3,6716500
+SVM,Gaussian RP,4,128,1024,8,0,classifier,3,709900
+SVM,Gaussian RP,4,128,1024,8,0,end_to_end,3,7731800
+SVM,Gaussian TRP,4,128,1024,8,0,projection,3,18938900
+SVM,Gaussian TRP,4,128,1024,8,0,classifier,3,916700
+SVM,Gaussian TRP,4,128,1024,8,0,end_to_end,3,17281000
+MLP,SRHT,4,128,1024,8,0,projection,3,21147700
+MLP,SRHT,4,128,1024,8,0,classifier,3,2066500
+MLP,SRHT,4,128,1024,8,0,end_to_end,3,28782500
+MLP,Gaussian RP,0,128,1024,8,0,projection,3,7338000
+MLP,Gaussian RP,0,128,1024,8,0,classifier,3,2086600
+MLP,Gaussian RP,0,128,1024,8,0,end_to_end,3,9110700
+SVM,STP-Gaussian,0,128,1024,8,0,end_to_end,3,3569700
+SVM,STP-Gaussian,0,128,1024,8,0,projection,3,2420900
+SVM,STP-Gaussian,0,128,1024,8,0,classifier,3,941700
+MLP,Gaussian TRP,0,128,1024,8,0,end_to_end,3,20634300
+MLP,Gaussian TRP,0,128,1024,8,0,projection,3,14111100
+MLP,Gaussian TRP,0,128,1024,8,0,classifier,3,2069800
+MLP,STP-Trainable,0,128,1024,8,0,end_to_end,3,3833300
+MLP,STP-Trainable,0,128,1024,8,0,projection,3,1711400
+MLP,STP-Trainable,0,128,1024,8,0,classifier,3,1928100
+SVM,SRHT,0,128,1024,8,0,classifier,3,731600
+SVM,SRHT,0,128,1024,8,0,end_to_end,3,24131400
+SVM,SRHT,0,128,1024,8,0,projection,3,21228800
+MLP,SRP,0,128,1024,8,0,classifier,3,2040100
+MLP,SRP,0,128,1024,8,0,end_to_end,3,4585500
+MLP,SRP,0,128,1024,8,0,projection,3,2491700
+MLP,STP-Gaussian,0,128,1024,8,0,classifier,3,2042900
+MLP,STP-Gaussian,0,128,1024,8,0,end_to_end,3,5760500
+MLP,STP-Gaussian,0,128,1024,8,0,projection,3,1721500
+SVM,Gaussian RP,0,128,1024,8,0,projection,3,6769600
+SVM,Gaussian RP,0,128,1024,8,0,classifier,3,692600
+SVM,Gaussian RP,0,128,1024,8,0,end_to_end,3,7326800
+SVM,Gaussian TRP,0,128,1024,8,0,projection,3,18178800
+SVM,Gaussian TRP,0,128,1024,8,0,classifier,3,760300
+SVM,Gaussian TRP,0,128,1024,8,0,end_to_end,3,16440700
+MLP,SRHT,0,128,1024,8,0,projection,3,24812700
+MLP,SRHT,0,128,1024,8,0,classifier,3,3559400
+MLP,SRHT,0,128,1024,8,0,end_to_end,3,23558200
+SVM,SRP,0,128,1024,8,0,end_to_end,3,3305900
+SVM,SRP,0,128,1024,8,0,projection,3,2454700
+SVM,SRP,0,128,1024,8,0,classifier,3,745400
+MLP,Dense-T,0,128,1024,8,0,end_to_end,3,8973100
+MLP,Dense-T,0,128,1024,8,0,projection,3,6739500
+MLP,Dense-T,0,128,1024,8,0,classifier,3,2117500
+MLP,Gaussian TRP,1,128,1024,8,0,end_to_end,3,22978100
+MLP,Gaussian TRP,1,128,1024,8,0,projection,3,14900600
+MLP,Gaussian TRP,1,128,1024,8,0,classifier,3,2227900
+MLP,STP-Trainable,1,128,1024,8,0,end_to_end,3,3922400
+MLP,STP-Trainable,1,128,1024,8,0,projection,3,1661900
+MLP,STP-Trainable,1,128,1024,8,0,classifier,3,1958600
+SVM,SRHT,1,128,1024,8,0,classifier,3,717300
+SVM,SRHT,1,128,1024,8,0,end_to_end,3,21757300
+SVM,SRHT,1,128,1024,8,0,projection,3,21712900
+MLP,SRP,1,128,1024,8,0,classifier,3,2076400
+MLP,SRP,1,128,1024,8,0,end_to_end,3,4612700
+MLP,SRP,1,128,1024,8,0,projection,3,2461800
+MLP,STP-Gaussian,1,128,1024,8,0,classifier,3,2123700
+MLP,STP-Gaussian,1,128,1024,8,0,end_to_end,3,4175900
+MLP,STP-Gaussian,1,128,1024,8,0,projection,3,1984100
+SVM,Gaussian RP,1,128,1024,8,0,projection,3,6798900
+SVM,Gaussian RP,1,128,1024,8,0,classifier,3,716300
+SVM,Gaussian RP,1,128,1024,8,0,end_to_end,3,7275000
+SVM,Gaussian TRP,1,128,1024,8,0,projection,3,27200300
+SVM,Gaussian TRP,1,128,1024,8,0,classifier,3,1085900
+SVM,Gaussian TRP,1,128,1024,8,0,end_to_end,3,20990000
+MLP,SRHT,1,128,1024,8,0,projection,3,21444700
+MLP,SRHT,1,128,1024,8,0,classifier,3,2098000
+MLP,SRHT,1,128,1024,8,0,end_to_end,3,23972000
+SVM,SRP,1,128,1024,8,0,end_to_end,3,3321800
+SVM,SRP,1,128,1024,8,0,projection,3,3182500
+SVM,SRP,1,128,1024,8,0,classifier,3,906100
+MLP,Dense-T,1,128,1024,8,0,end_to_end,3,9588300
+MLP,Dense-T,1,128,1024,8,0,projection,3,6885300
+MLP,Dense-T,1,128,1024,8,0,classifier,3,2035400
+MLP,Gaussian RP,1,128,1024,8,0,end_to_end,3,8855700
+MLP,Gaussian RP,1,128,1024,8,0,projection,3,6681900
+MLP,Gaussian RP,1,128,1024,8,0,classifier,3,1982500
+SVM,STP-Gaussian,1,128,1024,8,0,classifier,3,703500
+SVM,STP-Gaussian,1,128,1024,8,0,end_to_end,3,2396100
+SVM,STP-Gaussian,1,128,1024,8,0,projection,3,2333400
+MLP,STP-Trainable,2,128,1024,8,0,end_to_end,3,4455900
+MLP,STP-Trainable,2,128,1024,8,0,projection,3,1723000
+MLP,STP-Trainable,2,128,1024,8,0,classifier,3,1953500
+SVM,SRHT,2,128,1024,8,0,classifier,3,764900
+SVM,SRHT,2,128,1024,8,0,end_to_end,3,21545500
+SVM,SRHT,2,128,1024,8,0,projection,3,20922700
+MLP,SRP,2,128,1024,8,0,classifier,3,2014800
+MLP,SRP,2,128,1024,8,0,end_to_end,3,4597700
+MLP,SRP,2,128,1024,8,0,projection,3,2379000
+MLP,STP-Gaussian,2,128,1024,8,0,classifier,3,3011500
+MLP,STP-Gaussian,2,128,1024,8,0,end_to_end,3,3851300
+MLP,STP-Gaussian,2,128,1024,8,0,projection,3,1743000
+SVM,Gaussian RP,2,128,1024,8,0,projection,3,6804400
+SVM,Gaussian RP,2,128,1024,8,0,classifier,3,1531100
+SVM,Gaussian RP,2,128,1024,8,0,end_to_end,3,7352400
+SVM,Gaussian TRP,2,128,1024,8,0,projection,3,18579500
+SVM,Gaussian TRP,2,128,1024,8,0,classifier,3,877800
+SVM,Gaussian TRP,2,128,1024,8,0,end_to_end,3,16686600
+MLP,SRHT,2,128,1024,8,0,projection,3,21031200
+MLP,SRHT,2,128,1024,8,0,classifier,3,2069100
+MLP,SRHT,2,128,1024,8,0,end_to_end,3,23132300
+SVM,SRP,2,128,1024,8,0,end_to_end,3,3396300
+SVM,SRP,2,128,1024,8,0,projection,3,2519600
+SVM,SRP,2,128,1024,8,0,classifier,3,731400
+MLP,Dense-T,2,128,1024,8,0,end_to_end,3,9167500
+MLP,Dense-T,2,128,1024,8,0,projection,3,7088900
+MLP,Dense-T,2,128,1024,8,0,classifier,3,2158500
+MLP,Gaussian RP,2,128,1024,8,0,end_to_end,3,8856000
+MLP,Gaussian RP,2,128,1024,8,0,projection,3,6729700
+MLP,Gaussian RP,2,128,1024,8,0,classifier,3,2014600
+SVM,STP-Gaussian,2,128,1024,8,0,classifier,3,700800
+SVM,STP-Gaussian,2,128,1024,8,0,end_to_end,3,2392500
+SVM,STP-Gaussian,2,128,1024,8,0,projection,3,1644000
+MLP,Gaussian TRP,2,128,1024,8,0,classifier,3,2068300
+MLP,Gaussian TRP,2,128,1024,8,0,end_to_end,3,21108000
+MLP,Gaussian TRP,2,128,1024,8,0,projection,3,15568900
+MLP,SRP,3,128,1024,8,0,classifier,3,2011700
+MLP,SRP,3,128,1024,8,0,end_to_end,3,4560000
+MLP,SRP,3,128,1024,8,0,projection,3,2401700
+MLP,STP-Gaussian,3,128,1024,8,0,classifier,3,1935400
+MLP,STP-Gaussian,3,128,1024,8,0,end_to_end,3,3927000
+MLP,STP-Gaussian,3,128,1024,8,0,projection,3,1658800
+SVM,Gaussian RP,3,128,1024,8,0,projection,3,6951400
+SVM,Gaussian RP,3,128,1024,8,0,classifier,3,732500
+SVM,Gaussian RP,3,128,1024,8,0,end_to_end,3,7361300
+SVM,Gaussian TRP,3,128,1024,8,0,projection,3,18338500
+SVM,Gaussian TRP,3,128,1024,8,0,classifier,3,778100
+SVM,Gaussian TRP,3,128,1024,8,0,end_to_end,3,17304800
+MLP,SRHT,3,128,1024,8,0,projection,3,20984800
+MLP,SRHT,3,128,1024,8,0,classifier,3,2036000
+MLP,SRHT,3,128,1024,8,0,end_to_end,3,22966900
+SVM,SRP,3,128,1024,8,0,end_to_end,3,3430600
+SVM,SRP,3,128,1024,8,0,projection,3,2486600
+SVM,SRP,3,128,1024,8,0,classifier,3,751100
+MLP,Dense-T,3,128,1024,8,0,end_to_end,3,10130700
+MLP,Dense-T,3,128,1024,8,0,projection,3,7100900
+MLP,Dense-T,3,128,1024,8,0,classifier,3,2159900
+MLP,Gaussian RP,3,128,1024,8,0,end_to_end,3,9161100
+MLP,Gaussian RP,3,128,1024,8,0,projection,3,6930000
+MLP,Gaussian RP,3,128,1024,8,0,classifier,3,2055800
+SVM,STP-Gaussian,3,128,1024,8,0,classifier,3,731700
+SVM,STP-Gaussian,3,128,1024,8,0,end_to_end,3,2505400
+SVM,STP-Gaussian,3,128,1024,8,0,projection,3,1799300
+MLP,Gaussian TRP,3,128,1024,8,0,classifier,3,2059400
+MLP,Gaussian TRP,3,128,1024,8,0,end_to_end,3,25403100
+MLP,Gaussian TRP,3,128,1024,8,0,projection,3,17423200
+MLP,STP-Trainable,3,128,1024,8,0,classifier,3,2323000
+MLP,STP-Trainable,3,128,1024,8,0,end_to_end,3,3880400
+MLP,STP-Trainable,3,128,1024,8,0,projection,3,1749600
+SVM,SRHT,3,128,1024,8,0,projection,3,25207500
+SVM,SRHT,3,128,1024,8,0,classifier,3,937600
+SVM,SRHT,3,128,1024,8,0,end_to_end,3,24227800
+MLP,STP-Trainable,1,128,1024,8,0,projection,4,2189300
+MLP,STP-Trainable,1,128,1024,8,0,classifier,4,2092400
+MLP,STP-Trainable,1,128,1024,8,0,end_to_end,4,4038600
+SVM,SRHT,1,128,1024,8,0,end_to_end,4,21813900
+SVM,SRHT,1,128,1024,8,0,projection,4,20786100
+SVM,SRHT,1,128,1024,8,0,classifier,4,719600
+MLP,SRP,1,128,1024,8,0,end_to_end,4,5231600
+MLP,SRP,1,128,1024,8,0,projection,4,2480400
+MLP,SRP,1,128,1024,8,0,classifier,4,1979500
+MLP,STP-Gaussian,1,128,1024,8,0,end_to_end,4,3942800
+MLP,STP-Gaussian,1,128,1024,8,0,projection,4,1740700
+MLP,STP-Gaussian,1,128,1024,8,0,classifier,4,1964400
+SVM,Gaussian RP,1,128,1024,8,0,classifier,4,704300
+SVM,Gaussian RP,1,128,1024,8,0,end_to_end,4,7259400
+SVM,Gaussian RP,1,128,1024,8,0,projection,4,6685200
+SVM,Gaussian TRP,1,128,1024,8,0,classifier,4,696800
+SVM,Gaussian TRP,1,128,1024,8,0,end_to_end,4,18951500
+SVM,Gaussian TRP,1,128,1024,8,0,projection,4,14429200
+MLP,SRHT,1,128,1024,8,0,classifier,4,1994000
+MLP,SRHT,1,128,1024,8,0,end_to_end,4,23119800
+MLP,SRHT,1,128,1024,8,0,projection,4,20899200
+SVM,SRP,1,128,1024,8,0,projection,4,2556600
+SVM,SRP,1,128,1024,8,0,classifier,4,708400
+SVM,SRP,1,128,1024,8,0,end_to_end,4,3153800
+MLP,Dense-T,1,128,1024,8,0,projection,4,6768600
+MLP,Dense-T,1,128,1024,8,0,classifier,4,2025500
+MLP,Dense-T,1,128,1024,8,0,end_to_end,4,8497300
+MLP,Gaussian RP,1,128,1024,8,0,projection,4,6923400
+MLP,Gaussian RP,1,128,1024,8,0,classifier,4,2048300
+MLP,Gaussian RP,1,128,1024,8,0,end_to_end,4,8598800
+SVM,STP-Gaussian,1,128,1024,8,0,end_to_end,4,2568800
+SVM,STP-Gaussian,1,128,1024,8,0,projection,4,1662500
+SVM,STP-Gaussian,1,128,1024,8,0,classifier,4,632200
+MLP,Gaussian TRP,1,128,1024,8,0,end_to_end,4,22535200
+MLP,Gaussian TRP,1,128,1024,8,0,projection,4,14573100
+MLP,Gaussian TRP,1,128,1024,8,0,classifier,4,2153900
+MLP,SRP,2,128,1024,8,0,end_to_end,4,4566900
+MLP,SRP,2,128,1024,8,0,projection,4,2443700
+MLP,SRP,2,128,1024,8,0,classifier,4,1951300
+MLP,STP-Gaussian,2,128,1024,8,0,end_to_end,4,3809700
+MLP,STP-Gaussian,2,128,1024,8,0,projection,4,1717600
+MLP,STP-Gaussian,2,128,1024,8,0,classifier,4,1963200
+SVM,Gaussian RP,2,128,1024,8,0,classifier,4,782800
+SVM,Gaussian RP,2,128,1024,8,0,end_to_end,4,7339500
+SVM,Gaussian RP,2,128,1024,8,0,projection,4,6596100
+SVM,Gaussian TRP,2,128,1024,8,0,classifier,4,708600
+SVM,Gaussian TRP,2,128,1024,8,0,end_to_end,4,19523400
+SVM,Gaussian TRP,2,128,1024,8,0,projection,4,15322900
+MLP,SRHT,2,128,1024,8,0,classifier,4,1934900
+MLP,SRHT,2,128,1024,8,0,end_to_end,4,23317900
+MLP,SRHT,2,128,1024,8,0,projection,4,21010500
+SVM,SRP,2,128,1024,8,0,projection,4,2584000
+SVM,SRP,2,128,1024,8,0,classifier,4,750300
+SVM,SRP,2,128,1024,8,0,end_to_end,4,3259500
+MLP,Dense-T,2,128,1024,8,0,projection,4,7235200
+MLP,Dense-T,2,128,1024,8,0,classifier,4,2083800
+MLP,Dense-T,2,128,1024,8,0,end_to_end,4,8936700
+MLP,Gaussian RP,2,128,1024,8,0,projection,4,6821400
+MLP,Gaussian RP,2,128,1024,8,0,classifier,4,2010400
+MLP,Gaussian RP,2,128,1024,8,0,end_to_end,4,8615700
+SVM,STP-Gaussian,2,128,1024,8,0,end_to_end,4,2651700
+SVM,STP-Gaussian,2,128,1024,8,0,projection,4,1654200
+SVM,STP-Gaussian,2,128,1024,8,0,classifier,4,721900
+MLP,Gaussian TRP,2,128,1024,8,0,end_to_end,4,22294500
+MLP,Gaussian TRP,2,128,1024,8,0,projection,4,15205800
+MLP,Gaussian TRP,2,128,1024,8,0,classifier,4,2136300
+MLP,STP-Trainable,2,128,1024,8,0,end_to_end,4,3857700
+MLP,STP-Trainable,2,128,1024,8,0,projection,4,1724900
+MLP,STP-Trainable,2,128,1024,8,0,classifier,4,1913200
+SVM,SRHT,2,128,1024,8,0,classifier,4,690500
+SVM,SRHT,2,128,1024,8,0,end_to_end,4,28469200
+SVM,SRHT,2,128,1024,8,0,projection,4,20892200
+MLP,STP-Gaussian,3,128,1024,8,0,end_to_end,4,3946500
+MLP,STP-Gaussian,3,128,1024,8,0,projection,4,1718100
+MLP,STP-Gaussian,3,128,1024,8,0,classifier,4,1964300
+SVM,Gaussian RP,3,128,1024,8,0,classifier,4,707500
+SVM,Gaussian RP,3,128,1024,8,0,end_to_end,4,7436700
+SVM,Gaussian RP,3,128,1024,8,0,projection,4,7312600
+SVM,Gaussian TRP,3,128,1024,8,0,classifier,4,720600
+SVM,Gaussian TRP,3,128,1024,8,0,end_to_end,4,18307900
+SVM,Gaussian TRP,3,128,1024,8,0,projection,4,15156200
+MLP,SRHT,3,128,1024,8,0,classifier,4,2015300
+MLP,SRHT,3,128,1024,8,0,end_to_end,4,23039500
+MLP,SRHT,3,128,1024,8,0,projection,4,20963100
+SVM,SRP,3,128,1024,8,0,projection,4,2502700
+SVM,SRP,3,128,1024,8,0,classifier,4,725800
+SVM,SRP,3,128,1024,8,0,end_to_end,4,3150600
+MLP,Dense-T,3,128,1024,8,0,projection,4,6685000
+MLP,Dense-T,3,128,1024,8,0,classifier,4,2030700
+MLP,Dense-T,3,128,1024,8,0,end_to_end,4,8587100
+MLP,Gaussian RP,3,128,1024,8,0,projection,4,6816700
+MLP,Gaussian RP,3,128,1024,8,0,classifier,4,1995800
+MLP,Gaussian RP,3,128,1024,8,0,end_to_end,4,8882900
+SVM,STP-Gaussian,3,128,1024,8,0,end_to_end,4,2575700
+SVM,STP-Gaussian,3,128,1024,8,0,projection,4,1724200
+SVM,STP-Gaussian,3,128,1024,8,0,classifier,4,935300
+MLP,Gaussian TRP,3,128,1024,8,0,end_to_end,4,23577500
+MLP,Gaussian TRP,3,128,1024,8,0,projection,4,15764200
+MLP,Gaussian TRP,3,128,1024,8,0,classifier,4,2091300
+MLP,STP-Trainable,3,128,1024,8,0,end_to_end,4,4046500
+MLP,STP-Trainable,3,128,1024,8,0,projection,4,1796100
+MLP,STP-Trainable,3,128,1024,8,0,classifier,4,1973400
+SVM,SRHT,3,128,1024,8,0,classifier,4,715100
+SVM,SRHT,3,128,1024,8,0,end_to_end,4,21653400
+SVM,SRHT,3,128,1024,8,0,projection,4,20789300
+MLP,SRP,3,128,1024,8,0,classifier,4,1998900
+MLP,SRP,3,128,1024,8,0,end_to_end,4,4484000
+MLP,SRP,3,128,1024,8,0,projection,4,2398100
+SVM,Gaussian TRP,4,128,1024,8,0,classifier,4,756900
+SVM,Gaussian TRP,4,128,1024,8,0,end_to_end,4,21124400
+SVM,Gaussian TRP,4,128,1024,8,0,projection,4,15359700
+MLP,SRHT,4,128,1024,8,0,classifier,4,1960700
+MLP,SRHT,4,128,1024,8,0,end_to_end,4,23784900
+MLP,SRHT,4,128,1024,8,0,projection,4,21169300
+SVM,SRP,4,128,1024,8,0,projection,4,2528700
+SVM,SRP,4,128,1024,8,0,classifier,4,705000
+SVM,SRP,4,128,1024,8,0,end_to_end,4,3176700
+MLP,Dense-T,4,128,1024,8,0,projection,4,6847500
+MLP,Dense-T,4,128,1024,8,0,classifier,4,2039000
+MLP,Dense-T,4,128,1024,8,0,end_to_end,4,8627500
+MLP,Gaussian RP,4,128,1024,8,0,projection,4,6648100
+MLP,Gaussian RP,4,128,1024,8,0,classifier,4,1980100
+MLP,Gaussian RP,4,128,1024,8,0,end_to_end,4,8532300
+SVM,STP-Gaussian,4,128,1024,8,0,end_to_end,4,2534900
+SVM,STP-Gaussian,4,128,1024,8,0,projection,4,1636200
+SVM,STP-Gaussian,4,128,1024,8,0,classifier,4,619400
+MLP,Gaussian TRP,4,128,1024,8,0,end_to_end,4,20014900
+MLP,Gaussian TRP,4,128,1024,8,0,projection,4,13315300
+MLP,Gaussian TRP,4,128,1024,8,0,classifier,4,2119900
+MLP,STP-Trainable,4,128,1024,8,0,end_to_end,4,3850400
+MLP,STP-Trainable,4,128,1024,8,0,projection,4,1621200
+MLP,STP-Trainable,4,128,1024,8,0,classifier,4,1951600
+SVM,SRHT,4,128,1024,8,0,classifier,4,712400
+SVM,SRHT,4,128,1024,8,0,end_to_end,4,22091600
+SVM,SRHT,4,128,1024,8,0,projection,4,20666000
+MLP,SRP,4,128,1024,8,0,classifier,4,2067700
+MLP,SRP,4,128,1024,8,0,end_to_end,4,4440300
+MLP,SRP,4,128,1024,8,0,projection,4,2424200
+MLP,STP-Gaussian,4,128,1024,8,0,classifier,4,1987000
+MLP,STP-Gaussian,4,128,1024,8,0,end_to_end,4,3951500
+MLP,STP-Gaussian,4,128,1024,8,0,projection,4,1877600
+SVM,Gaussian RP,4,128,1024,8,0,projection,4,6618500
+SVM,Gaussian RP,4,128,1024,8,0,classifier,4,653600
+SVM,Gaussian RP,4,128,1024,8,0,end_to_end,4,7234300
+MLP,SRHT,0,128,1024,8,0,classifier,4,1961700
+MLP,SRHT,0,128,1024,8,0,end_to_end,4,22917000
+MLP,SRHT,0,128,1024,8,0,projection,4,20609000
+SVM,SRP,0,128,1024,8,0,projection,4,2963900
+SVM,SRP,0,128,1024,8,0,classifier,4,828400
+SVM,SRP,0,128,1024,8,0,end_to_end,4,3437200
+MLP,Dense-T,0,128,1024,8,0,projection,4,7393500
+MLP,Dense-T,0,128,1024,8,0,classifier,4,2215900
+MLP,Dense-T,0,128,1024,8,0,end_to_end,4,9443800
+MLP,Gaussian RP,0,128,1024,8,0,projection,4,6801800
+MLP,Gaussian RP,0,128,1024,8,0,classifier,4,1994600
+MLP,Gaussian RP,0,128,1024,8,0,end_to_end,4,8851200
+SVM,STP-Gaussian,0,128,1024,8,0,end_to_end,4,2596500
+SVM,STP-Gaussian,0,128,1024,8,0,projection,4,1721300
+SVM,STP-Gaussian,0,128,1024,8,0,classifier,4,677300
+MLP,Gaussian TRP,0,128,1024,8,0,end_to_end,4,19266400
+MLP,Gaussian TRP,0,128,1024,8,0,projection,4,12938300
+MLP,Gaussian TRP,0,128,1024,8,0,classifier,4,2078500
+MLP,STP-Trainable,0,128,1024,8,0,end_to_end,4,3969800
+MLP,STP-Trainable,0,128,1024,8,0,projection,4,2192600
+MLP,STP-Trainable,0,128,1024,8,0,classifier,4,2094700
+SVM,SRHT,0,128,1024,8,0,classifier,4,739900
+SVM,SRHT,0,128,1024,8,0,end_to_end,4,21961600
+SVM,SRHT,0,128,1024,8,0,projection,4,21001300
+MLP,SRP,0,128,1024,8,0,classifier,4,2107700
+MLP,SRP,0,128,1024,8,0,end_to_end,4,4424600
+MLP,SRP,0,128,1024,8,0,projection,4,2458900
+MLP,STP-Gaussian,0,128,1024,8,0,classifier,4,1949500
+MLP,STP-Gaussian,0,128,1024,8,0,end_to_end,4,3769100
+MLP,STP-Gaussian,0,128,1024,8,0,projection,4,1593400
+SVM,Gaussian RP,0,128,1024,8,0,projection,4,6678100
+SVM,Gaussian RP,0,128,1024,8,0,classifier,4,669300
+SVM,Gaussian RP,0,128,1024,8,0,end_to_end,4,7236700
+SVM,Gaussian TRP,0,128,1024,8,0,projection,4,16104400
+SVM,Gaussian TRP,0,128,1024,8,0,classifier,4,810700
+SVM,Gaussian TRP,0,128,1024,8,0,end_to_end,4,15203900
+SVM,Gaussian TRP,3,128,1024,8,0,end_to_end,5,15204500
+SVM,Gaussian TRP,3,128,1024,8,0,projection,5,13227400
+SVM,Gaussian TRP,3,128,1024,8,0,classifier,5,732000
+MLP,SRHT,3,128,1024,8,0,end_to_end,5,23528800
+MLP,SRHT,3,128,1024,8,0,projection,5,20974200
+MLP,SRHT,3,128,1024,8,0,classifier,5,1995100
+SVM,SRP,3,128,1024,8,0,classifier,5,692300
+SVM,SRP,3,128,1024,8,0,end_to_end,5,3113900
+SVM,SRP,3,128,1024,8,0,projection,5,2380300
+MLP,Dense-T,3,128,1024,8,0,classifier,5,1948200
+MLP,Dense-T,3,128,1024,8,0,end_to_end,5,8534200
+MLP,Dense-T,3,128,1024,8,0,projection,5,6585800
+MLP,Gaussian RP,3,128,1024,8,0,classifier,5,1920200
+MLP,Gaussian RP,3,128,1024,8,0,end_to_end,5,8645900
+MLP,Gaussian RP,3,128,1024,8,0,projection,5,6569100
+SVM,STP-Gaussian,3,128,1024,8,0,projection,5,1892500
+SVM,STP-Gaussian,3,128,1024,8,0,classifier,5,660100
+SVM,STP-Gaussian,3,128,1024,8,0,end_to_end,5,2459000
+MLP,Gaussian TRP,3,128,1024,8,0,projection,5,15938500
+MLP,Gaussian TRP,3,128,1024,8,0,classifier,5,2128900
+MLP,Gaussian TRP,3,128,1024,8,0,end_to_end,5,17401500
+MLP,STP-Trainable,3,128,1024,8,0,projection,5,1806600
+MLP,STP-Trainable,3,128,1024,8,0,classifier,5,1970200
+MLP,STP-Trainable,3,128,1024,8,0,end_to_end,5,3617100
+SVM,SRHT,3,128,1024,8,0,end_to_end,5,22145600
+SVM,SRHT,3,128,1024,8,0,projection,5,21411300
+SVM,SRHT,3,128,1024,8,0,classifier,5,767400
+MLP,SRP,3,128,1024,8,0,end_to_end,5,4499000
+MLP,SRP,3,128,1024,8,0,projection,5,2416800
+MLP,SRP,3,128,1024,8,0,classifier,5,1967000
+MLP,STP-Gaussian,3,128,1024,8,0,end_to_end,5,3790800
+MLP,STP-Gaussian,3,128,1024,8,0,projection,5,1636900
+MLP,STP-Gaussian,3,128,1024,8,0,classifier,5,1919000
+SVM,Gaussian RP,3,128,1024,8,0,classifier,5,696300
+SVM,Gaussian RP,3,128,1024,8,0,end_to_end,5,7394600
+SVM,Gaussian RP,3,128,1024,8,0,projection,5,6700500
+MLP,SRHT,4,128,1024,8,0,end_to_end,5,23463100
+MLP,SRHT,4,128,1024,8,0,projection,5,20829200
+MLP,SRHT,4,128,1024,8,0,classifier,5,2013500
+SVM,SRP,4,128,1024,8,0,classifier,5,687000
+SVM,SRP,4,128,1024,8,0,end_to_end,5,3174000
+SVM,SRP,4,128,1024,8,0,projection,5,2333600
+MLP,Dense-T,4,128,1024,8,0,classifier,5,1976400
+MLP,Dense-T,4,128,1024,8,0,end_to_end,5,8925500
+MLP,Dense-T,4,128,1024,8,0,projection,5,6987800
+MLP,Gaussian RP,4,128,1024,8,0,classifier,5,1995900
+MLP,Gaussian RP,4,128,1024,8,0,end_to_end,5,9383800
+MLP,Gaussian RP,4,128,1024,8,0,projection,5,6936900
+SVM,STP-Gaussian,4,128,1024,8,0,projection,5,2215800
+SVM,STP-Gaussian,4,128,1024,8,0,classifier,5,750700
+SVM,STP-Gaussian,4,128,1024,8,0,end_to_end,5,2717300
+MLP,Gaussian TRP,4,128,1024,8,0,projection,5,28001300
+MLP,Gaussian TRP,4,128,1024,8,0,classifier,5,2841500
+MLP,Gaussian TRP,4,128,1024,8,0,end_to_end,5,34770600
+MLP,STP-Trainable,4,128,1024,8,0,projection,5,1877600
+MLP,STP-Trainable,4,128,1024,8,0,classifier,5,2097300
+MLP,STP-Trainable,4,128,1024,8,0,end_to_end,5,4881200
+SVM,SRHT,4,128,1024,8,0,end_to_end,5,21450600
+SVM,SRHT,4,128,1024,8,0,projection,5,20632800
+SVM,SRHT,4,128,1024,8,0,classifier,5,680100
+MLP,SRP,4,128,1024,8,0,end_to_end,5,4636400
+MLP,SRP,4,128,1024,8,0,projection,5,2398900
+MLP,SRP,4,128,1024,8,0,classifier,5,1945000
+MLP,STP-Gaussian,4,128,1024,8,0,end_to_end,5,3828100
+MLP,STP-Gaussian,4,128,1024,8,0,projection,5,1627300
+MLP,STP-Gaussian,4,128,1024,8,0,classifier,5,1961400
+SVM,Gaussian RP,4,128,1024,8,0,classifier,5,778600
+SVM,Gaussian RP,4,128,1024,8,0,end_to_end,5,7498900
+SVM,Gaussian RP,4,128,1024,8,0,projection,5,6867100
+SVM,Gaussian TRP,4,128,1024,8,0,classifier,5,738100
+SVM,Gaussian TRP,4,128,1024,8,0,end_to_end,5,20943100
+SVM,Gaussian TRP,4,128,1024,8,0,projection,5,19268100
+SVM,SRP,0,128,1024,8,0,classifier,5,712500
+SVM,SRP,0,128,1024,8,0,end_to_end,5,3204400
+SVM,SRP,0,128,1024,8,0,projection,5,2461800
+MLP,Dense-T,0,128,1024,8,0,classifier,5,2034100
+MLP,Dense-T,0,128,1024,8,0,end_to_end,5,8883100
+MLP,Dense-T,0,128,1024,8,0,projection,5,7084300
+MLP,Gaussian RP,0,128,1024,8,0,classifier,5,1953400
+MLP,Gaussian RP,0,128,1024,8,0,end_to_end,5,8614800
+MLP,Gaussian RP,0,128,1024,8,0,projection,5,6603800
+SVM,STP-Gaussian,0,128,1024,8,0,projection,5,1883600
+SVM,STP-Gaussian,0,128,1024,8,0,classifier,5,659700
+SVM,STP-Gaussian,0,128,1024,8,0,end_to_end,5,2477200
+MLP,Gaussian TRP,0,128,1024,8,0,projection,5,16179900
+MLP,Gaussian TRP,0,128,1024,8,0,classifier,5,2004400
+MLP,Gaussian TRP,0,128,1024,8,0,end_to_end,5,16623800
+MLP,STP-Trainable,0,128,1024,8,0,projection,5,1845400
+MLP,STP-Trainable,0,128,1024,8,0,classifier,5,1960500
+MLP,STP-Trainable,0,128,1024,8,0,end_to_end,5,3742400
+SVM,SRHT,0,128,1024,8,0,end_to_end,5,22109300
+SVM,SRHT,0,128,1024,8,0,projection,5,20993300
+SVM,SRHT,0,128,1024,8,0,classifier,5,804700
+MLP,SRP,0,128,1024,8,0,end_to_end,5,4762900
+MLP,SRP,0,128,1024,8,0,projection,5,2414600
+MLP,SRP,0,128,1024,8,0,classifier,5,1959800
+MLP,STP-Gaussian,0,128,1024,8,0,end_to_end,5,3967200
+MLP,STP-Gaussian,0,128,1024,8,0,projection,5,1740000
+MLP,STP-Gaussian,0,128,1024,8,0,classifier,5,1940300
+SVM,Gaussian RP,0,128,1024,8,0,classifier,5,821500
+SVM,Gaussian RP,0,128,1024,8,0,end_to_end,5,7554200
+SVM,Gaussian RP,0,128,1024,8,0,projection,5,6909200
+SVM,Gaussian TRP,0,128,1024,8,0,classifier,5,748900
+SVM,Gaussian TRP,0,128,1024,8,0,end_to_end,5,22160100
+SVM,Gaussian TRP,0,128,1024,8,0,projection,5,16399800
+MLP,SRHT,0,128,1024,8,0,classifier,5,1950500
+MLP,SRHT,0,128,1024,8,0,end_to_end,5,23044100
+MLP,SRHT,0,128,1024,8,0,projection,5,21109600
+MLP,Gaussian RP,1,128,1024,8,0,classifier,5,2171700
+MLP,Gaussian RP,1,128,1024,8,0,end_to_end,5,13283400
+MLP,Gaussian RP,1,128,1024,8,0,projection,5,7048600
+SVM,STP-Gaussian,1,128,1024,8,0,projection,5,2060500
+SVM,STP-Gaussian,1,128,1024,8,0,classifier,5,731900
+SVM,STP-Gaussian,1,128,1024,8,0,end_to_end,5,2578200
+MLP,Gaussian TRP,1,128,1024,8,0,projection,5,18544600
+MLP,Gaussian TRP,1,128,1024,8,0,classifier,5,2028100
+MLP,Gaussian TRP,1,128,1024,8,0,end_to_end,5,16390700
+MLP,STP-Trainable,1,128,1024,8,0,projection,5,1885300
+MLP,STP-Trainable,1,128,1024,8,0,classifier,5,1974500
+MLP,STP-Trainable,1,128,1024,8,0,end_to_end,5,3680700
+SVM,SRHT,1,128,1024,8,0,end_to_end,5,22356900
+SVM,SRHT,1,128,1024,8,0,projection,5,22505500
+SVM,SRHT,1,128,1024,8,0,classifier,5,765500
+MLP,SRP,1,128,1024,8,0,end_to_end,5,4588200
+MLP,SRP,1,128,1024,8,0,projection,5,2344800
+MLP,SRP,1,128,1024,8,0,classifier,5,1934500
+MLP,STP-Gaussian,1,128,1024,8,0,end_to_end,5,3892600
+MLP,STP-Gaussian,1,128,1024,8,0,projection,5,1642700
+MLP,STP-Gaussian,1,128,1024,8,0,classifier,5,1894200
+SVM,Gaussian RP,1,128,1024,8,0,classifier,5,778500
+SVM,Gaussian RP,1,128,1024,8,0,end_to_end,5,7895800
+SVM,Gaussian RP,1,128,1024,8,0,projection,5,7272200
+SVM,Gaussian TRP,1,128,1024,8,0,classifier,5,733400
+SVM,Gaussian TRP,1,128,1024,8,0,end_to_end,5,21856000
+SVM,Gaussian TRP,1,128,1024,8,0,projection,5,22385900
+MLP,SRHT,1,128,1024,8,0,classifier,5,1966200
+MLP,SRHT,1,128,1024,8,0,end_to_end,5,23804100
+MLP,SRHT,1,128,1024,8,0,projection,5,20939400
+SVM,SRP,1,128,1024,8,0,projection,5,2466000
+SVM,SRP,1,128,1024,8,0,classifier,5,713600
+SVM,SRP,1,128,1024,8,0,end_to_end,5,3132200
+MLP,Dense-T,1,128,1024,8,0,projection,5,6679900
+MLP,Dense-T,1,128,1024,8,0,classifier,5,2001000
+MLP,Dense-T,1,128,1024,8,0,end_to_end,5,8511200
+MLP,Gaussian TRP,2,128,1024,8,0,projection,5,16471500
+MLP,Gaussian TRP,2,128,1024,8,0,classifier,5,2116800
+MLP,Gaussian TRP,2,128,1024,8,0,end_to_end,5,16169800
+MLP,STP-Trainable,2,128,1024,8,0,projection,5,1861100
+MLP,STP-Trainable,2,128,1024,8,0,classifier,5,2047200
+MLP,STP-Trainable,2,128,1024,8,0,end_to_end,5,3832400
+SVM,SRHT,2,128,1024,8,0,end_to_end,5,22345600
+SVM,SRHT,2,128,1024,8,0,projection,5,20944100
+SVM,SRHT,2,128,1024,8,0,classifier,5,753000
+MLP,SRP,2,128,1024,8,0,end_to_end,5,4620900
+MLP,SRP,2,128,1024,8,0,projection,5,2387300
+MLP,SRP,2,128,1024,8,0,classifier,5,1928900
+MLP,STP-Gaussian,2,128,1024,8,0,end_to_end,5,3883600
+MLP,STP-Gaussian,2,128,1024,8,0,projection,5,1635600
+MLP,STP-Gaussian,2,128,1024,8,0,classifier,5,1993800
+SVM,Gaussian RP,2,128,1024,8,0,classifier,5,894600
+SVM,Gaussian RP,2,128,1024,8,0,end_to_end,5,8997100
+SVM,Gaussian RP,2,128,1024,8,0,projection,5,7184200
+SVM,Gaussian TRP,2,128,1024,8,0,classifier,5,694000
+SVM,Gaussian TRP,2,128,1024,8,0,end_to_end,5,19705400
+SVM,Gaussian TRP,2,128,1024,8,0,projection,5,18831000
+MLP,SRHT,2,128,1024,8,0,classifier,5,1987300
+MLP,SRHT,2,128,1024,8,0,end_to_end,5,23023600
+MLP,SRHT,2,128,1024,8,0,projection,5,20754000
+SVM,SRP,2,128,1024,8,0,projection,5,2575000
+SVM,SRP,2,128,1024,8,0,classifier,5,786000
+SVM,SRP,2,128,1024,8,0,end_to_end,5,3112200
+MLP,Dense-T,2,128,1024,8,0,projection,5,6898400
+MLP,Dense-T,2,128,1024,8,0,classifier,5,2105100
+MLP,Dense-T,2,128,1024,8,0,end_to_end,5,9357500
+MLP,Gaussian RP,2,128,1024,8,0,projection,5,7543300
+MLP,Gaussian RP,2,128,1024,8,0,classifier,5,2066600
+MLP,Gaussian RP,2,128,1024,8,0,end_to_end,5,9369900
+SVM,STP-Gaussian,2,128,1024,8,0,end_to_end,5,2631700
+SVM,STP-Gaussian,2,128,1024,8,0,projection,5,1919600
+SVM,STP-Gaussian,2,128,1024,8,0,classifier,5,702200
+MLP,Gaussian RP,0,128,1024,8,0,end_to_end,6,9752400
+MLP,Gaussian RP,0,128,1024,8,0,projection,6,7087300
+MLP,Gaussian RP,0,128,1024,8,0,classifier,6,2147700
+SVM,STP-Gaussian,0,128,1024,8,0,classifier,6,764700
+SVM,STP-Gaussian,0,128,1024,8,0,end_to_end,6,2546800
+SVM,STP-Gaussian,0,128,1024,8,0,projection,6,1789900
+MLP,Gaussian TRP,0,128,1024,8,0,classifier,6,2245100
+MLP,Gaussian TRP,0,128,1024,8,0,end_to_end,6,29892700
+MLP,Gaussian TRP,0,128,1024,8,0,projection,6,21305700
+MLP,STP-Trainable,0,128,1024,8,0,classifier,6,1983100
+MLP,STP-Trainable,0,128,1024,8,0,end_to_end,6,3796300
+MLP,STP-Trainable,0,128,1024,8,0,projection,6,1766600
+SVM,SRHT,0,128,1024,8,0,projection,6,23225800
+SVM,SRHT,0,128,1024,8,0,classifier,6,719600
+SVM,SRHT,0,128,1024,8,0,end_to_end,6,22256600
+MLP,SRP,0,128,1024,8,0,projection,6,2574600
+MLP,SRP,0,128,1024,8,0,classifier,6,2022200
+MLP,SRP,0,128,1024,8,0,end_to_end,6,4667500
+MLP,STP-Gaussian,0,128,1024,8,0,projection,6,3104700
+MLP,STP-Gaussian,0,128,1024,8,0,classifier,6,2017400
+MLP,STP-Gaussian,0,128,1024,8,0,end_to_end,6,3849900
+SVM,Gaussian RP,0,128,1024,8,0,end_to_end,6,7433400
+SVM,Gaussian RP,0,128,1024,8,0,projection,6,6623900
+SVM,Gaussian RP,0,128,1024,8,0,classifier,6,753300
+SVM,Gaussian TRP,0,128,1024,8,0,end_to_end,6,17395500
+SVM,Gaussian TRP,0,128,1024,8,0,projection,6,23282100
+SVM,Gaussian TRP,0,128,1024,8,0,classifier,6,844800
+MLP,SRHT,0,128,1024,8,0,end_to_end,6,23013300
+MLP,SRHT,0,128,1024,8,0,projection,6,20778500
+MLP,SRHT,0,128,1024,8,0,classifier,6,1969300
+SVM,SRP,0,128,1024,8,0,classifier,6,741000
+SVM,SRP,0,128,1024,8,0,end_to_end,6,3199000
+SVM,SRP,0,128,1024,8,0,projection,6,2420000
+MLP,Dense-T,0,128,1024,8,0,classifier,6,2035200
+MLP,Dense-T,0,128,1024,8,0,end_to_end,6,8830100
+MLP,Dense-T,0,128,1024,8,0,projection,6,9319000
+MLP,Gaussian TRP,1,128,1024,8,0,classifier,6,2267800
+MLP,Gaussian TRP,1,128,1024,8,0,end_to_end,6,34008300
+MLP,Gaussian TRP,1,128,1024,8,0,projection,6,18646100
+MLP,STP-Trainable,1,128,1024,8,0,classifier,6,1986600
+MLP,STP-Trainable,1,128,1024,8,0,end_to_end,6,3790900
+MLP,STP-Trainable,1,128,1024,8,0,projection,6,1786600
+SVM,SRHT,1,128,1024,8,0,projection,6,21130900
+SVM,SRHT,1,128,1024,8,0,classifier,6,738100
+SVM,SRHT,1,128,1024,8,0,end_to_end,6,21958100
+MLP,SRP,1,128,1024,8,0,projection,6,2602300
+MLP,SRP,1,128,1024,8,0,classifier,6,2007000
+MLP,SRP,1,128,1024,8,0,end_to_end,6,4477300
+MLP,STP-Gaussian,1,128,1024,8,0,projection,6,1964700
+MLP,STP-Gaussian,1,128,1024,8,0,classifier,6,1986700
+MLP,STP-Gaussian,1,128,1024,8,0,end_to_end,6,5822900
+SVM,Gaussian RP,1,128,1024,8,0,end_to_end,6,7395400
+SVM,Gaussian RP,1,128,1024,8,0,projection,6,6617000
+SVM,Gaussian RP,1,128,1024,8,0,classifier,6,1018100
+SVM,Gaussian TRP,1,128,1024,8,0,end_to_end,6,17480800
+SVM,Gaussian TRP,1,128,1024,8,0,projection,6,13049500
+SVM,Gaussian TRP,1,128,1024,8,0,classifier,6,782600
+MLP,SRHT,1,128,1024,8,0,end_to_end,6,23014100
+MLP,SRHT,1,128,1024,8,0,projection,6,20742600
+MLP,SRHT,1,128,1024,8,0,classifier,6,1971800
+SVM,SRP,1,128,1024,8,0,classifier,6,730400
+SVM,SRP,1,128,1024,8,0,end_to_end,6,3291900
+SVM,SRP,1,128,1024,8,0,projection,6,2423700
+MLP,Dense-T,1,128,1024,8,0,classifier,6,2060100
+MLP,Dense-T,1,128,1024,8,0,end_to_end,6,9124700
+MLP,Dense-T,1,128,1024,8,0,projection,6,6737300
+MLP,Gaussian RP,1,128,1024,8,0,classifier,6,1986600
+MLP,Gaussian RP,1,128,1024,8,0,end_to_end,6,9041100
+MLP,Gaussian RP,1,128,1024,8,0,projection,6,6895800
+SVM,STP-Gaussian,1,128,1024,8,0,projection,6,1780800
+SVM,STP-Gaussian,1,128,1024,8,0,classifier,6,632500
+SVM,STP-Gaussian,1,128,1024,8,0,end_to_end,6,2422900
+MLP,STP-Trainable,2,128,1024,8,0,classifier,6,2002200
+MLP,STP-Trainable,2,128,1024,8,0,end_to_end,6,3640300
+MLP,STP-Trainable,2,128,1024,8,0,projection,6,1674000
+SVM,SRHT,2,128,1024,8,0,projection,6,21215100
+SVM,SRHT,2,128,1024,8,0,classifier,6,963800
+SVM,SRHT,2,128,1024,8,0,end_to_end,6,22107500
+MLP,SRP,2,128,1024,8,0,projection,6,2572100
+MLP,SRP,2,128,1024,8,0,classifier,6,1991600
+MLP,SRP,2,128,1024,8,0,end_to_end,6,4388500
+MLP,STP-Gaussian,2,128,1024,8,0,projection,6,1885700
+MLP,STP-Gaussian,2,128,1024,8,0,classifier,6,1988700
+MLP,STP-Gaussian,2,128,1024,8,0,end_to_end,6,3695900
+SVM,Gaussian RP,2,128,1024,8,0,end_to_end,6,7540900
+SVM,Gaussian RP,2,128,1024,8,0,projection,6,6684700
+SVM,Gaussian RP,2,128,1024,8,0,classifier,6,767900
+SVM,Gaussian TRP,2,128,1024,8,0,end_to_end,6,22852100
+SVM,Gaussian TRP,2,128,1024,8,0,projection,6,15297800
+SVM,Gaussian TRP,2,128,1024,8,0,classifier,6,813400
+MLP,SRHT,2,128,1024,8,0,end_to_end,6,23514500
+MLP,SRHT,2,128,1024,8,0,projection,6,20808600
+MLP,SRHT,2,128,1024,8,0,classifier,6,2019800
+SVM,SRP,2,128,1024,8,0,classifier,6,684900
+SVM,SRP,2,128,1024,8,0,end_to_end,6,3165800
+SVM,SRP,2,128,1024,8,0,projection,6,2324000
+MLP,Dense-T,2,128,1024,8,0,classifier,6,2095800
+MLP,Dense-T,2,128,1024,8,0,end_to_end,6,8920700
+MLP,Dense-T,2,128,1024,8,0,projection,6,6915200
+MLP,Gaussian RP,2,128,1024,8,0,classifier,6,1952300
+MLP,Gaussian RP,2,128,1024,8,0,end_to_end,6,10088100
+MLP,Gaussian RP,2,128,1024,8,0,projection,6,10696700
+SVM,STP-Gaussian,2,128,1024,8,0,projection,6,1873100
+SVM,STP-Gaussian,2,128,1024,8,0,classifier,6,649500
+SVM,STP-Gaussian,2,128,1024,8,0,end_to_end,6,2350000
+MLP,Gaussian TRP,2,128,1024,8,0,projection,6,23053900
+MLP,Gaussian TRP,2,128,1024,8,0,classifier,6,2151600
+MLP,Gaussian TRP,2,128,1024,8,0,end_to_end,6,29417700
+MLP,SRP,3,128,1024,8,0,projection,6,2489500
+MLP,SRP,3,128,1024,8,0,classifier,6,1964900
+MLP,SRP,3,128,1024,8,0,end_to_end,6,4349100
+MLP,STP-Gaussian,3,128,1024,8,0,projection,6,1896900
+MLP,STP-Gaussian,3,128,1024,8,0,classifier,6,2028000
+MLP,STP-Gaussian,3,128,1024,8,0,end_to_end,6,3795200
+SVM,Gaussian RP,3,128,1024,8,0,end_to_end,6,7313100
+SVM,Gaussian RP,3,128,1024,8,0,projection,6,6672400
+SVM,Gaussian RP,3,128,1024,8,0,classifier,6,722400
+SVM,Gaussian TRP,3,128,1024,8,0,end_to_end,6,17246800
+SVM,Gaussian TRP,3,128,1024,8,0,projection,6,13664600
+SVM,Gaussian TRP,3,128,1024,8,0,classifier,6,749100
+MLP,SRHT,3,128,1024,8,0,end_to_end,6,23076800
+MLP,SRHT,3,128,1024,8,0,projection,6,20814100
+MLP,SRHT,3,128,1024,8,0,classifier,6,1989700
+SVM,SRP,3,128,1024,8,0,classifier,6,698400
+SVM,SRP,3,128,1024,8,0,end_to_end,6,3119900
+SVM,SRP,3,128,1024,8,0,projection,6,2297200
+MLP,Dense-T,3,128,1024,8,0,classifier,6,2032500
+MLP,Dense-T,3,128,1024,8,0,end_to_end,6,8567900
+MLP,Dense-T,3,128,1024,8,0,projection,6,6597700
+MLP,Gaussian RP,3,128,1024,8,0,classifier,6,2014600
+MLP,Gaussian RP,3,128,1024,8,0,end_to_end,6,8631200
+MLP,Gaussian RP,3,128,1024,8,0,projection,6,6591700
+SVM,STP-Gaussian,3,128,1024,8,0,projection,6,1989900
+SVM,STP-Gaussian,3,128,1024,8,0,classifier,6,688600
+SVM,STP-Gaussian,3,128,1024,8,0,end_to_end,6,2480300
+MLP,Gaussian TRP,3,128,1024,8,0,projection,6,18483700
+MLP,Gaussian TRP,3,128,1024,8,0,classifier,6,3426200
+MLP,Gaussian TRP,3,128,1024,8,0,end_to_end,6,22006100
+MLP,STP-Trainable,3,128,1024,8,0,projection,6,1957700
+MLP,STP-Trainable,3,128,1024,8,0,classifier,6,2004300
+MLP,STP-Trainable,3,128,1024,8,0,end_to_end,6,3733700
+SVM,SRHT,3,128,1024,8,0,end_to_end,6,22365600
+SVM,SRHT,3,128,1024,8,0,projection,6,21036400
+SVM,SRHT,3,128,1024,8,0,classifier,6,776300
+MLP,STP-Gaussian,4,128,1024,8,0,projection,6,1845300
+MLP,STP-Gaussian,4,128,1024,8,0,classifier,6,2070100
+MLP,STP-Gaussian,4,128,1024,8,0,end_to_end,6,3779800
+SVM,Gaussian RP,4,128,1024,8,0,end_to_end,6,7684600
+SVM,Gaussian RP,4,128,1024,8,0,projection,6,6769400
+SVM,Gaussian RP,4,128,1024,8,0,classifier,6,738700
+SVM,Gaussian TRP,4,128,1024,8,0,end_to_end,6,19765500
+SVM,Gaussian TRP,4,128,1024,8,0,projection,6,15960900
+SVM,Gaussian TRP,4,128,1024,8,0,classifier,6,775400
+MLP,SRHT,4,128,1024,8,0,end_to_end,6,23651800
+MLP,SRHT,4,128,1024,8,0,projection,6,20919100
+MLP,SRHT,4,128,1024,8,0,classifier,6,1997900
+SVM,SRP,4,128,1024,8,0,classifier,6,771700
+SVM,SRP,4,128,1024,8,0,end_to_end,6,3425200
+SVM,SRP,4,128,1024,8,0,projection,6,2451800
+MLP,Dense-T,4,128,1024,8,0,classifier,6,2044400
+MLP,Dense-T,4,128,1024,8,0,end_to_end,6,9359200
+MLP,Dense-T,4,128,1024,8,0,projection,6,6859800
+MLP,Gaussian RP,4,128,1024,8,0,classifier,6,1965100
+MLP,Gaussian RP,4,128,1024,8,0,end_to_end,6,8768400
+MLP,Gaussian RP,4,128,1024,8,0,projection,6,6733700
+SVM,STP-Gaussian,4,128,1024,8,0,projection,6,2058000
+SVM,STP-Gaussian,4,128,1024,8,0,classifier,6,728400
+SVM,STP-Gaussian,4,128,1024,8,0,end_to_end,6,2499000
+MLP,Gaussian TRP,4,128,1024,8,0,projection,6,16987600
+MLP,Gaussian TRP,4,128,1024,8,0,classifier,6,1998800
+MLP,Gaussian TRP,4,128,1024,8,0,end_to_end,6,23093200
+MLP,STP-Trainable,4,128,1024,8,0,projection,6,1874300
+MLP,STP-Trainable,4,128,1024,8,0,classifier,6,2000800
+MLP,STP-Trainable,4,128,1024,8,0,end_to_end,6,3781400
+SVM,SRHT,4,128,1024,8,0,end_to_end,6,21494700
+SVM,SRHT,4,128,1024,8,0,projection,6,20892200
+SVM,SRHT,4,128,1024,8,0,classifier,6,678600
+MLP,SRP,4,128,1024,8,0,end_to_end,6,4661700
+MLP,SRP,4,128,1024,8,0,projection,6,2541300
+MLP,SRP,4,128,1024,8,0,classifier,6,2105300
+MLP,SRP,2,128,1024,8,0,classifier,7,2019900
+MLP,SRP,2,128,1024,8,0,end_to_end,7,4486500
+MLP,SRP,2,128,1024,8,0,projection,7,2413200
+MLP,STP-Gaussian,2,128,1024,8,0,classifier,7,1960600
+MLP,STP-Gaussian,2,128,1024,8,0,end_to_end,7,3878400
+MLP,STP-Gaussian,2,128,1024,8,0,projection,7,1684700
+SVM,Gaussian RP,2,128,1024,8,0,projection,7,6805600
+SVM,Gaussian RP,2,128,1024,8,0,classifier,7,767000
+SVM,Gaussian RP,2,128,1024,8,0,end_to_end,7,7296700
+SVM,Gaussian TRP,2,128,1024,8,0,projection,7,26247300
+SVM,Gaussian TRP,2,128,1024,8,0,classifier,7,787200
+SVM,Gaussian TRP,2,128,1024,8,0,end_to_end,7,20491700
+MLP,SRHT,2,128,1024,8,0,projection,7,23618400
+MLP,SRHT,2,128,1024,8,0,classifier,7,2057900
+MLP,SRHT,2,128,1024,8,0,end_to_end,7,23920800
+SVM,SRP,2,128,1024,8,0,end_to_end,7,3242500
+SVM,SRP,2,128,1024,8,0,projection,7,2394900
+SVM,SRP,2,128,1024,8,0,classifier,7,742900
+MLP,Dense-T,2,128,1024,8,0,end_to_end,7,9004100
+MLP,Dense-T,2,128,1024,8,0,projection,7,6931100
+MLP,Dense-T,2,128,1024,8,0,classifier,7,2063700
+MLP,Gaussian RP,2,128,1024,8,0,end_to_end,7,9509100
+MLP,Gaussian RP,2,128,1024,8,0,projection,7,7059000
+MLP,Gaussian RP,2,128,1024,8,0,classifier,7,2046200
+SVM,STP-Gaussian,2,128,1024,8,0,classifier,7,720500
+SVM,STP-Gaussian,2,128,1024,8,0,end_to_end,7,2566900
+SVM,STP-Gaussian,2,128,1024,8,0,projection,7,1741900
+MLP,Gaussian TRP,2,128,1024,8,0,classifier,7,2021000
+MLP,Gaussian TRP,2,128,1024,8,0,end_to_end,7,33232600
+MLP,Gaussian TRP,2,128,1024,8,0,projection,7,20175300
+MLP,STP-Trainable,2,128,1024,8,0,classifier,7,1975100
+MLP,STP-Trainable,2,128,1024,8,0,end_to_end,7,3851600
+MLP,STP-Trainable,2,128,1024,8,0,projection,7,1615900
+SVM,SRHT,2,128,1024,8,0,projection,7,20959700
+SVM,SRHT,2,128,1024,8,0,classifier,7,732000
+SVM,SRHT,2,128,1024,8,0,end_to_end,7,21745500
+MLP,STP-Gaussian,3,128,1024,8,0,classifier,7,1992400
+MLP,STP-Gaussian,3,128,1024,8,0,end_to_end,7,3752400
+MLP,STP-Gaussian,3,128,1024,8,0,projection,7,1735400
+SVM,Gaussian RP,3,128,1024,8,0,projection,7,6850100
+SVM,Gaussian RP,3,128,1024,8,0,classifier,7,736400
+SVM,Gaussian RP,3,128,1024,8,0,end_to_end,7,7415200
+SVM,Gaussian TRP,3,128,1024,8,0,projection,7,17554200
+SVM,Gaussian TRP,3,128,1024,8,0,classifier,7,797200
+SVM,Gaussian TRP,3,128,1024,8,0,end_to_end,7,16395500
+MLP,SRHT,3,128,1024,8,0,projection,7,21294600
+MLP,SRHT,3,128,1024,8,0,classifier,7,2527900
+MLP,SRHT,3,128,1024,8,0,end_to_end,7,29207100
+SVM,SRP,3,128,1024,8,0,end_to_end,7,3333900
+SVM,SRP,3,128,1024,8,0,projection,7,2458200
+SVM,SRP,3,128,1024,8,0,classifier,7,759800
+MLP,Dense-T,3,128,1024,8,0,end_to_end,7,8826800
+MLP,Dense-T,3,128,1024,8,0,projection,7,6731700
+MLP,Dense-T,3,128,1024,8,0,classifier,7,2127600
+MLP,Gaussian RP,3,128,1024,8,0,end_to_end,7,8931900
+MLP,Gaussian RP,3,128,1024,8,0,projection,7,6753100
+MLP,Gaussian RP,3,128,1024,8,0,classifier,7,2076000
+SVM,STP-Gaussian,3,128,1024,8,0,classifier,7,820800
+SVM,STP-Gaussian,3,128,1024,8,0,end_to_end,7,2649500
+SVM,STP-Gaussian,3,128,1024,8,0,projection,7,1988800
+MLP,Gaussian TRP,3,128,1024,8,0,classifier,7,2115300
+MLP,Gaussian TRP,3,128,1024,8,0,end_to_end,7,26704700
+MLP,Gaussian TRP,3,128,1024,8,0,projection,7,22202900
+MLP,STP-Trainable,3,128,1024,8,0,classifier,7,1947700
+MLP,STP-Trainable,3,128,1024,8,0,end_to_end,7,3939500
+MLP,STP-Trainable,3,128,1024,8,0,projection,7,1686100
+SVM,SRHT,3,128,1024,8,0,projection,7,23583100
+SVM,SRHT,3,128,1024,8,0,classifier,7,870700
+SVM,SRHT,3,128,1024,8,0,end_to_end,7,22545800
+MLP,SRP,3,128,1024,8,0,projection,7,2497400
+MLP,SRP,3,128,1024,8,0,classifier,7,1994300
+MLP,SRP,3,128,1024,8,0,end_to_end,7,4326200
+SVM,Gaussian TRP,4,128,1024,8,0,projection,7,20364800
+SVM,Gaussian TRP,4,128,1024,8,0,classifier,7,969900
+SVM,Gaussian TRP,4,128,1024,8,0,end_to_end,7,21300600
+MLP,SRHT,4,128,1024,8,0,projection,7,21668800
+MLP,SRHT,4,128,1024,8,0,classifier,7,2079000
+MLP,SRHT,4,128,1024,8,0,end_to_end,7,23602300
+SVM,SRP,4,128,1024,8,0,end_to_end,7,6564800
+SVM,SRP,4,128,1024,8,0,projection,7,2533100
+SVM,SRP,4,128,1024,8,0,classifier,7,841300
+MLP,Dense-T,4,128,1024,8,0,end_to_end,7,9458200
+MLP,Dense-T,4,128,1024,8,0,projection,7,6978000
+MLP,Dense-T,4,128,1024,8,0,classifier,7,2202100
+MLP,Gaussian RP,4,128,1024,8,0,end_to_end,7,9036800
+MLP,Gaussian RP,4,128,1024,8,0,projection,7,7000600
+MLP,Gaussian RP,4,128,1024,8,0,classifier,7,2153800
+SVM,STP-Gaussian,4,128,1024,8,0,classifier,7,774400
+SVM,STP-Gaussian,4,128,1024,8,0,end_to_end,7,2510500
+SVM,STP-Gaussian,4,128,1024,8,0,projection,7,1785300
+MLP,Gaussian TRP,4,128,1024,8,0,classifier,7,2025800
+MLP,Gaussian TRP,4,128,1024,8,0,end_to_end,7,23988500
+MLP,Gaussian TRP,4,128,1024,8,0,projection,7,16954200
+MLP,STP-Trainable,4,128,1024,8,0,classifier,7,2024100
+MLP,STP-Trainable,4,128,1024,8,0,end_to_end,7,4070500
+MLP,STP-Trainable,4,128,1024,8,0,projection,7,1842900
+SVM,SRHT,4,128,1024,8,0,projection,7,20972000
+SVM,SRHT,4,128,1024,8,0,classifier,7,702000
+SVM,SRHT,4,128,1024,8,0,end_to_end,7,21280200
+MLP,SRP,4,128,1024,8,0,projection,7,2514000
+MLP,SRP,4,128,1024,8,0,classifier,7,1970400
+MLP,SRP,4,128,1024,8,0,end_to_end,7,4363200
+MLP,STP-Gaussian,4,128,1024,8,0,projection,7,1888700
+MLP,STP-Gaussian,4,128,1024,8,0,classifier,7,1972700
+MLP,STP-Gaussian,4,128,1024,8,0,end_to_end,7,3619200
+SVM,Gaussian RP,4,128,1024,8,0,end_to_end,7,7365500
+SVM,Gaussian RP,4,128,1024,8,0,projection,7,6655500
+SVM,Gaussian RP,4,128,1024,8,0,classifier,7,729100
+MLP,SRHT,0,128,1024,8,0,projection,7,21141200
+MLP,SRHT,0,128,1024,8,0,classifier,7,2070000
+MLP,SRHT,0,128,1024,8,0,end_to_end,7,25598900
+SVM,SRP,0,128,1024,8,0,end_to_end,7,3303700
+SVM,SRP,0,128,1024,8,0,projection,7,2414600
+SVM,SRP,0,128,1024,8,0,classifier,7,727300
+MLP,Dense-T,0,128,1024,8,0,end_to_end,7,8752000
+MLP,Dense-T,0,128,1024,8,0,projection,7,6772100
+MLP,Dense-T,0,128,1024,8,0,classifier,7,2049700
+MLP,Gaussian RP,0,128,1024,8,0,end_to_end,7,10914200
+MLP,Gaussian RP,0,128,1024,8,0,projection,7,7496800
+MLP,Gaussian RP,0,128,1024,8,0,classifier,7,2071600
+SVM,STP-Gaussian,0,128,1024,8,0,classifier,7,1994200
+SVM,STP-Gaussian,0,128,1024,8,0,end_to_end,7,2955000
+SVM,STP-Gaussian,0,128,1024,8,0,projection,7,1795200
+MLP,Gaussian TRP,0,128,1024,8,0,classifier,7,2004200
+MLP,Gaussian TRP,0,128,1024,8,0,end_to_end,7,19446400
+MLP,Gaussian TRP,0,128,1024,8,0,projection,7,12885700
+MLP,STP-Trainable,0,128,1024,8,0,classifier,7,2035200
+MLP,STP-Trainable,0,128,1024,8,0,end_to_end,7,3859600
+MLP,STP-Trainable,0,128,1024,8,0,projection,7,1680400
+SVM,SRHT,0,128,1024,8,0,projection,7,21018000
+SVM,SRHT,0,128,1024,8,0,classifier,7,723400
+SVM,SRHT,0,128,1024,8,0,end_to_end,7,21683700
+MLP,SRP,0,128,1024,8,0,projection,7,2468500
+MLP,SRP,0,128,1024,8,0,classifier,7,1998800
+MLP,SRP,0,128,1024,8,0,end_to_end,7,4388500
+MLP,STP-Gaussian,0,128,1024,8,0,projection,7,1934700
+MLP,STP-Gaussian,0,128,1024,8,0,classifier,7,1951200
+MLP,STP-Gaussian,0,128,1024,8,0,end_to_end,7,3818600
+SVM,Gaussian RP,0,128,1024,8,0,end_to_end,7,7387500
+SVM,Gaussian RP,0,128,1024,8,0,projection,7,6563900
+SVM,Gaussian RP,0,128,1024,8,0,classifier,7,648300
+SVM,Gaussian TRP,0,128,1024,8,0,end_to_end,7,20829500
+SVM,Gaussian TRP,0,128,1024,8,0,projection,7,18410600
+SVM,Gaussian TRP,0,128,1024,8,0,classifier,7,729700
+SVM,SRP,1,128,1024,8,0,end_to_end,7,3324700
+SVM,SRP,1,128,1024,8,0,projection,7,2433900
+SVM,SRP,1,128,1024,8,0,classifier,7,768200
+MLP,Dense-T,1,128,1024,8,0,end_to_end,7,9169100
+MLP,Dense-T,1,128,1024,8,0,projection,7,6806700
+MLP,Dense-T,1,128,1024,8,0,classifier,7,2011700
+MLP,Gaussian RP,1,128,1024,8,0,end_to_end,7,8784700
+MLP,Gaussian RP,1,128,1024,8,0,projection,7,6637400
+MLP,Gaussian RP,1,128,1024,8,0,classifier,7,1960200
+SVM,STP-Gaussian,1,128,1024,8,0,classifier,7,761800
+SVM,STP-Gaussian,1,128,1024,8,0,end_to_end,7,2598500
+SVM,STP-Gaussian,1,128,1024,8,0,projection,7,1674600
+MLP,Gaussian TRP,1,128,1024,8,0,classifier,7,2040200
+MLP,Gaussian TRP,1,128,1024,8,0,end_to_end,7,20630500
+MLP,Gaussian TRP,1,128,1024,8,0,projection,7,12912600
+MLP,STP-Trainable,1,128,1024,8,0,classifier,7,1923200
+MLP,STP-Trainable,1,128,1024,8,0,end_to_end,7,3813700
+MLP,STP-Trainable,1,128,1024,8,0,projection,7,1720600
+SVM,SRHT,1,128,1024,8,0,projection,7,22779500
+SVM,SRHT,1,128,1024,8,0,classifier,7,835200
+SVM,SRHT,1,128,1024,8,0,end_to_end,7,21834900
+MLP,SRP,1,128,1024,8,0,projection,7,2514700
+MLP,SRP,1,128,1024,8,0,classifier,7,2002700
+MLP,SRP,1,128,1024,8,0,end_to_end,7,4416800
+MLP,STP-Gaussian,1,128,1024,8,0,projection,7,1860400
+MLP,STP-Gaussian,1,128,1024,8,0,classifier,7,1968700
+MLP,STP-Gaussian,1,128,1024,8,0,end_to_end,7,3631400
+SVM,Gaussian RP,1,128,1024,8,0,end_to_end,7,7400600
+SVM,Gaussian RP,1,128,1024,8,0,projection,7,6648200
+SVM,Gaussian RP,1,128,1024,8,0,classifier,7,745900
+SVM,Gaussian TRP,1,128,1024,8,0,end_to_end,7,21364700
+SVM,Gaussian TRP,1,128,1024,8,0,projection,7,18140500
+SVM,Gaussian TRP,1,128,1024,8,0,classifier,7,792600
+MLP,SRHT,1,128,1024,8,0,end_to_end,7,23170400
+MLP,SRHT,1,128,1024,8,0,projection,7,22665700
+MLP,SRHT,1,128,1024,8,0,classifier,7,2051300
+SVM,Dense-T,0,128,1024,8,10,projection,1,7110400
+SVM,Dense-T,0,128,1024,8,10,classifier,1,652100
+SVM,Dense-T,0,128,1024,8,10,end_to_end,1,7658700
+SVM,STP-Trainable,0,128,1024,8,10,classifier,1,637800
+SVM,STP-Trainable,0,128,1024,8,10,end_to_end,1,2964300
+SVM,STP-Trainable,0,128,1024,8,10,projection,1,1684900
+SVM,Dense-T,1,128,1024,8,10,projection,1,6468100
+SVM,Dense-T,1,128,1024,8,10,classifier,1,597600
+SVM,Dense-T,1,128,1024,8,10,end_to_end,1,7004200
+SVM,STP-Trainable,1,128,1024,8,10,classifier,1,1026500
+SVM,STP-Trainable,1,128,1024,8,10,end_to_end,1,2888800
+SVM,STP-Trainable,1,128,1024,8,10,projection,1,1749800
+SVM,Dense-T,2,128,1024,8,10,projection,1,7074800
+SVM,Dense-T,2,128,1024,8,10,classifier,1,607600
+SVM,Dense-T,2,128,1024,8,10,end_to_end,1,7783700
+SVM,STP-Trainable,2,128,1024,8,10,classifier,1,654000
+SVM,STP-Trainable,2,128,1024,8,10,end_to_end,1,2268500
+SVM,STP-Trainable,2,128,1024,8,10,projection,1,1598600
+SVM,STP-Trainable,3,128,1024,8,10,classifier,1,598500
+SVM,STP-Trainable,3,128,1024,8,10,end_to_end,1,2319500
+SVM,STP-Trainable,3,128,1024,8,10,projection,1,1625200
+SVM,Dense-T,3,128,1024,8,10,end_to_end,1,6787400
+SVM,Dense-T,3,128,1024,8,10,projection,1,6260600
+SVM,Dense-T,3,128,1024,8,10,classifier,1,572000
+SVM,STP-Trainable,4,128,1024,8,10,classifier,1,679900
+SVM,STP-Trainable,4,128,1024,8,10,end_to_end,1,2425900
+SVM,STP-Trainable,4,128,1024,8,10,projection,1,1717800
+SVM,Dense-T,4,128,1024,8,10,end_to_end,1,7978300
+SVM,Dense-T,4,128,1024,8,10,projection,1,7824400
+SVM,Dense-T,4,128,1024,8,10,classifier,1,606600
+SVM,STP-Trainable,2,128,1024,8,0,end_to_end,2,2490900
+SVM,STP-Trainable,2,128,1024,8,0,projection,2,2070200
+SVM,STP-Trainable,2,128,1024,8,0,classifier,2,675100
+SVM,Dense-T,2,128,1024,8,0,projection,2,7133900
+SVM,Dense-T,2,128,1024,8,0,classifier,2,1166100
+SVM,Dense-T,2,128,1024,8,0,end_to_end,2,7831200
+SVM,STP-Trainable,3,128,1024,8,0,end_to_end,2,3475600
+SVM,STP-Trainable,3,128,1024,8,0,projection,2,1691000
+SVM,STP-Trainable,3,128,1024,8,0,classifier,2,618500
+SVM,Dense-T,3,128,1024,8,0,projection,2,7223600
+SVM,Dense-T,3,128,1024,8,0,classifier,2,747900
+SVM,Dense-T,3,128,1024,8,0,end_to_end,2,7690100
+SVM,STP-Trainable,4,128,1024,8,0,end_to_end,2,2603300
+SVM,STP-Trainable,4,128,1024,8,0,projection,2,1653000
+SVM,STP-Trainable,4,128,1024,8,0,classifier,2,681300
+SVM,Dense-T,4,128,1024,8,0,projection,2,6675400
+SVM,Dense-T,4,128,1024,8,0,classifier,2,665700
+SVM,Dense-T,4,128,1024,8,0,end_to_end,2,7054300
+SVM,Dense-T,0,128,1024,8,0,projection,2,6620100
+SVM,Dense-T,0,128,1024,8,0,classifier,2,638800
+SVM,Dense-T,0,128,1024,8,0,end_to_end,2,6886800
+SVM,STP-Trainable,0,128,1024,8,0,classifier,2,723900
+SVM,STP-Trainable,0,128,1024,8,0,end_to_end,2,2363300
+SVM,STP-Trainable,0,128,1024,8,0,projection,2,1564700
+SVM,Dense-T,1,128,1024,8,0,projection,2,7246100
+SVM,Dense-T,1,128,1024,8,0,classifier,2,752800
+SVM,Dense-T,1,128,1024,8,0,end_to_end,2,8496400
+SVM,STP-Trainable,1,128,1024,8,0,classifier,2,700400
+SVM,STP-Trainable,1,128,1024,8,0,end_to_end,2,2476100
+SVM,STP-Trainable,1,128,1024,8,0,projection,2,2108800
+SVM,Dense-T,4,128,1024,8,0,classifier,3,749900
+SVM,Dense-T,4,128,1024,8,0,end_to_end,3,7032400
+SVM,Dense-T,4,128,1024,8,0,projection,3,6244500
+SVM,STP-Trainable,4,128,1024,8,0,end_to_end,3,2498100
+SVM,STP-Trainable,4,128,1024,8,0,projection,3,2093700
+SVM,STP-Trainable,4,128,1024,8,0,classifier,3,655100
+SVM,Dense-T,0,128,1024,8,0,classifier,3,1121600
+SVM,Dense-T,0,128,1024,8,0,end_to_end,3,7797400
+SVM,Dense-T,0,128,1024,8,0,projection,3,7126800
+SVM,STP-Trainable,0,128,1024,8,0,end_to_end,3,2844000
+SVM,STP-Trainable,0,128,1024,8,0,projection,3,1690500
+SVM,STP-Trainable,0,128,1024,8,0,classifier,3,612700
+SVM,Dense-T,1,128,1024,8,0,classifier,3,717900
+SVM,Dense-T,1,128,1024,8,0,end_to_end,3,7315200
+SVM,Dense-T,1,128,1024,8,0,projection,3,6492600
+SVM,STP-Trainable,1,128,1024,8,0,end_to_end,3,2532400
+SVM,STP-Trainable,1,128,1024,8,0,projection,3,1651000
+SVM,STP-Trainable,1,128,1024,8,0,classifier,3,619000
+SVM,Dense-T,2,128,1024,8,0,classifier,3,715300
+SVM,Dense-T,2,128,1024,8,0,end_to_end,3,7028100
+SVM,Dense-T,2,128,1024,8,0,projection,3,6376500
+SVM,STP-Trainable,2,128,1024,8,0,end_to_end,3,2531100
+SVM,STP-Trainable,2,128,1024,8,0,projection,3,1620900
+SVM,STP-Trainable,2,128,1024,8,0,classifier,3,586900
+SVM,Dense-T,3,128,1024,8,0,classifier,3,792000
+SVM,Dense-T,3,128,1024,8,0,end_to_end,3,7373300
+SVM,Dense-T,3,128,1024,8,0,projection,3,6627900
+SVM,STP-Trainable,3,128,1024,8,0,end_to_end,3,2609000
+SVM,STP-Trainable,3,128,1024,8,0,projection,3,1661900
+SVM,STP-Trainable,3,128,1024,8,0,classifier,3,632700
+SVM,Dense-T,1,128,1024,8,0,end_to_end,4,7827800
+SVM,Dense-T,1,128,1024,8,0,projection,4,6948700
+SVM,Dense-T,1,128,1024,8,0,classifier,4,1129700
+SVM,STP-Trainable,1,128,1024,8,0,projection,4,1896100
+SVM,STP-Trainable,1,128,1024,8,0,classifier,4,677100
+SVM,STP-Trainable,1,128,1024,8,0,end_to_end,4,2874200
+SVM,Dense-T,2,128,1024,8,0,end_to_end,4,8219000
+SVM,Dense-T,2,128,1024,8,0,projection,4,7196500
+SVM,Dense-T,2,128,1024,8,0,classifier,4,805200
+SVM,STP-Trainable,2,128,1024,8,0,projection,4,2786000
+SVM,STP-Trainable,2,128,1024,8,0,classifier,4,1150100
+SVM,STP-Trainable,2,128,1024,8,0,end_to_end,4,2477700
+SVM,STP-Trainable,3,128,1024,8,0,projection,4,1901100
+SVM,STP-Trainable,3,128,1024,8,0,classifier,4,650700
+SVM,STP-Trainable,3,128,1024,8,0,end_to_end,4,2339000
+SVM,Dense-T,3,128,1024,8,0,classifier,4,737300
+SVM,Dense-T,3,128,1024,8,0,end_to_end,4,8142300
+SVM,Dense-T,3,128,1024,8,0,projection,4,7414500
+SVM,STP-Trainable,4,128,1024,8,0,projection,4,1852800
+SVM,STP-Trainable,4,128,1024,8,0,classifier,4,649000
+SVM,STP-Trainable,4,128,1024,8,0,end_to_end,4,2197400
+SVM,Dense-T,4,128,1024,8,0,classifier,4,991400
+SVM,Dense-T,4,128,1024,8,0,end_to_end,4,8630200
+SVM,Dense-T,4,128,1024,8,0,projection,4,6813400
+SVM,STP-Trainable,0,128,1024,8,0,projection,4,1867200
+SVM,STP-Trainable,0,128,1024,8,0,classifier,4,645300
+SVM,STP-Trainable,0,128,1024,8,0,end_to_end,4,2346500
+SVM,Dense-T,0,128,1024,8,0,classifier,4,778300
+SVM,Dense-T,0,128,1024,8,0,end_to_end,4,7405000
+SVM,Dense-T,0,128,1024,8,0,projection,4,6957500
+SVM,STP-Trainable,3,128,1024,8,0,classifier,5,773800
+SVM,STP-Trainable,3,128,1024,8,0,end_to_end,5,2414100
+SVM,STP-Trainable,3,128,1024,8,0,projection,5,1620100
+SVM,Dense-T,3,128,1024,8,0,end_to_end,5,7448700
+SVM,Dense-T,3,128,1024,8,0,projection,5,6477400
+SVM,Dense-T,3,128,1024,8,0,classifier,5,768700
+SVM,STP-Trainable,4,128,1024,8,0,classifier,5,670100
+SVM,STP-Trainable,4,128,1024,8,0,end_to_end,5,2462500
+SVM,STP-Trainable,4,128,1024,8,0,projection,5,1634500
+SVM,Dense-T,4,128,1024,8,0,end_to_end,5,7430500
+SVM,Dense-T,4,128,1024,8,0,projection,5,6485600
+SVM,Dense-T,4,128,1024,8,0,classifier,5,645100
+SVM,Dense-T,0,128,1024,8,0,end_to_end,5,7153400
+SVM,Dense-T,0,128,1024,8,0,projection,5,6224800
+SVM,Dense-T,0,128,1024,8,0,classifier,5,593400
+SVM,STP-Trainable,0,128,1024,8,0,projection,5,1815300
+SVM,STP-Trainable,0,128,1024,8,0,classifier,5,681100
+SVM,STP-Trainable,0,128,1024,8,0,end_to_end,5,2289200
+SVM,Dense-T,1,128,1024,8,0,end_to_end,5,7278200
+SVM,Dense-T,1,128,1024,8,0,projection,5,6336500
+SVM,Dense-T,1,128,1024,8,0,classifier,5,681800
+SVM,STP-Trainable,1,128,1024,8,0,projection,5,1824700
+SVM,STP-Trainable,1,128,1024,8,0,classifier,5,648700
+SVM,STP-Trainable,1,128,1024,8,0,end_to_end,5,2365400
+SVM,Dense-T,2,128,1024,8,0,end_to_end,5,7108700
+SVM,Dense-T,2,128,1024,8,0,projection,5,7188700
+SVM,Dense-T,2,128,1024,8,0,classifier,5,809600
+SVM,STP-Trainable,2,128,1024,8,0,projection,5,2832600
+SVM,STP-Trainable,2,128,1024,8,0,classifier,5,739500
+SVM,STP-Trainable,2,128,1024,8,0,end_to_end,5,2595900
+SVM,Dense-T,0,128,1024,8,0,projection,6,6778900
+SVM,Dense-T,0,128,1024,8,0,classifier,6,687000
+SVM,Dense-T,0,128,1024,8,0,end_to_end,6,6991600
+SVM,STP-Trainable,0,128,1024,8,0,classifier,6,708900
+SVM,STP-Trainable,0,128,1024,8,0,end_to_end,6,2518700
+SVM,STP-Trainable,0,128,1024,8,0,projection,6,1690900
+SVM,Dense-T,1,128,1024,8,0,projection,6,6652300
+SVM,Dense-T,1,128,1024,8,0,classifier,6,653100
+SVM,Dense-T,1,128,1024,8,0,end_to_end,6,7077400
+SVM,STP-Trainable,1,128,1024,8,0,classifier,6,708100
+SVM,STP-Trainable,1,128,1024,8,0,end_to_end,6,2306500
+SVM,STP-Trainable,1,128,1024,8,0,projection,6,1558600
+SVM,Dense-T,2,128,1024,8,0,projection,6,7548900
+SVM,Dense-T,2,128,1024,8,0,classifier,6,843900
+SVM,Dense-T,2,128,1024,8,0,end_to_end,6,7661000
+SVM,STP-Trainable,2,128,1024,8,0,classifier,6,735200
+SVM,STP-Trainable,2,128,1024,8,0,end_to_end,6,2369300
+SVM,STP-Trainable,2,128,1024,8,0,projection,6,1578700
+SVM,Dense-T,3,128,1024,8,0,projection,6,6924100
+SVM,Dense-T,3,128,1024,8,0,classifier,6,760400
+SVM,Dense-T,3,128,1024,8,0,end_to_end,6,7269900
+SVM,STP-Trainable,3,128,1024,8,0,classifier,6,733200
+SVM,STP-Trainable,3,128,1024,8,0,end_to_end,6,2399900
+SVM,STP-Trainable,3,128,1024,8,0,projection,6,1709100
+SVM,STP-Trainable,4,128,1024,8,0,classifier,6,705400
+SVM,STP-Trainable,4,128,1024,8,0,end_to_end,6,2571600
+SVM,STP-Trainable,4,128,1024,8,0,projection,6,1672100
+SVM,Dense-T,4,128,1024,8,0,end_to_end,6,7510600
+SVM,Dense-T,4,128,1024,8,0,projection,6,6841700
+SVM,Dense-T,4,128,1024,8,0,classifier,6,690100
+SVM,Dense-T,2,128,1024,8,0,classifier,7,717900
+SVM,Dense-T,2,128,1024,8,0,end_to_end,7,7315000
+SVM,Dense-T,2,128,1024,8,0,projection,7,6573900
+SVM,STP-Trainable,2,128,1024,8,0,end_to_end,7,2402300
+SVM,STP-Trainable,2,128,1024,8,0,projection,7,1698800
+SVM,STP-Trainable,2,128,1024,8,0,classifier,7,618200
+SVM,STP-Trainable,3,128,1024,8,0,end_to_end,7,2837200
+SVM,STP-Trainable,3,128,1024,8,0,projection,7,1820300
+SVM,STP-Trainable,3,128,1024,8,0,classifier,7,746800
+SVM,Dense-T,3,128,1024,8,0,projection,7,6694300
+SVM,Dense-T,3,128,1024,8,0,classifier,7,670000
+SVM,Dense-T,3,128,1024,8,0,end_to_end,7,7498700
+SVM,STP-Trainable,4,128,1024,8,0,end_to_end,7,2577900
+SVM,STP-Trainable,4,128,1024,8,0,projection,7,1655300
+SVM,STP-Trainable,4,128,1024,8,0,classifier,7,701600
+SVM,Dense-T,4,128,1024,8,0,projection,7,6570900
+SVM,Dense-T,4,128,1024,8,0,classifier,7,623100
+SVM,Dense-T,4,128,1024,8,0,end_to_end,7,7360900
+SVM,STP-Trainable,0,128,1024,8,0,end_to_end,7,2505300
+SVM,STP-Trainable,0,128,1024,8,0,projection,7,1642700
+SVM,STP-Trainable,0,128,1024,8,0,classifier,7,613400
+SVM,Dense-T,0,128,1024,8,0,projection,7,6632800
+SVM,Dense-T,0,128,1024,8,0,classifier,7,627600
+SVM,Dense-T,0,128,1024,8,0,end_to_end,7,6836600
+SVM,Dense-T,1,128,1024,8,0,projection,7,6591400
+SVM,Dense-T,1,128,1024,8,0,classifier,7,650500
+SVM,Dense-T,1,128,1024,8,0,end_to_end,7,6848600
+SVM,STP-Trainable,1,128,1024,8,0,classifier,7,758500
+SVM,STP-Trainable,1,128,1024,8,0,end_to_end,7,2443600
+SVM,STP-Trainable,1,128,1024,8,0,projection,7,1672900

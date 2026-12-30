@@ -1,0 +1,29 @@
+dataset: UCI HAR
+D: 561
+d: 357
+b: 17
+classes: 6
+train: 5879
+validation: 1473
+test: 2947
+split_count: 1
+C: 0.1
+dimensions:
+- 425
+- 357
+- 289
+- 204
+- 136
+blocks:
+- 3
+- 17
+- 51
+trp:
+- 17
+- 33
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4

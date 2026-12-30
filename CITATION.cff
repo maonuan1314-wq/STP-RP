@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version of STP-RP when referring to the software or its archived results."
+title: "Random Projection Based on the Semi-Tensor Product: Reducing Computational and Storage Costs"
+type: software
+authors:
+  - name: "STP-RP contributors"
+version: "1.0.0"
+date-released: 2026-12-30
+repository-code: "https://github.com/maonuan1314-wq/STP-RP"
+url: "https://github.com/maonuan1314-wq/STP-RP/releases/tag/v1.0.0"
